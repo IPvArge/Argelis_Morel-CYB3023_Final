@@ -1,0 +1,25 @@
+{
+  "initial_sync": {
+    "expected": "initial-value",
+    "replica_value": "initial-value",
+    "primary_info": "# Replication\nrole:master\nconnected_slaves:1\nslave0:ip=172.21.0.7,port=6379,state=online,offset=128,lag=1\nmaster_failover_state:no-failover\nmaster_replid:8b7fb47aed010005bbf5d5cf75309a25697a3d17\nmaster_replid2:0000000000000000000000000000000000000000\nmaster_repl_offset:128\nsecond_repl_offset:-1\nrepl_backlog_active:1\nrepl_backlog_size:1048576\nrepl_backlog_first_byte_offset:1\nrepl_backlog_histlen:128",
+    "replica_info": "# Replication\nrole:slave\nmaster_host:redis\nmaster_port:6379\nmaster_link_status:up\nmaster_last_io_seconds_ago:2\nmaster_sync_in_progress:0\nslave_read_repl_offset:128\nslave_repl_offset:128\nslave_priority:100\nslave_read_only:1\nreplica_announced:1\nconnected_slaves:0\nmaster_failover_state:no-failover\nmaster_replid:8b7fb47aed010005bbf5d5cf75309a25697a3d17\nmaster_replid2:0000000000000000000000000000000000000000\nmaster_repl_offset:128\nsecond_repl_offset:-1\nrepl_backlog_active:1\nrepl_backlog_size:1048576\nrepl_backlog_first_byte_offset:129\nrepl_backlog_histlen:0",
+    "result": "PASS"
+  },
+  "replica_outage": {
+    "primary_value": "updated-during-outage",
+    "primary_info": "# Replication\nrole:master\nconnected_slaves:0\nmaster_failover_state:no-failover\nmaster_replid:8b7fb47aed010005bbf5d5cf75309a25697a3d17\nmaster_replid2:0000000000000000000000000000000000000000\nmaster_repl_offset:250\nsecond_repl_offset:-1\nrepl_backlog_active:1\nrepl_backlog_size:1048576\nrepl_backlog_first_byte_offset:1\nrepl_backlog_histlen:250",
+    "result": "PASS"
+  },
+  "replica_recovery": {
+    "replica_value": "updated-during-outage",
+    "replica_info": "# Replication\nrole:slave\nmaster_host:redis\nmaster_port:6379\nmaster_link_status:up\nmaster_last_io_seconds_ago:1\nmaster_sync_in_progress:0\nslave_read_repl_offset:250\nslave_repl_offset:250\nslave_priority:100\nslave_read_only:1\nreplica_announced:1\nconnected_slaves:0\nmaster_failover_state:no-failover\nmaster_replid:8b7fb47aed010005bbf5d5cf75309a25697a3d17\nmaster_replid2:0000000000000000000000000000000000000000\nmaster_repl_offset:250\nsecond_repl_offset:-1\nrepl_backlog_active:1\nrepl_backlog_size:1048576\nrepl_backlog_first_byte_offset:129\nrepl_backlog_histlen:122",
+    "result": "PASS"
+  },
+  "primary_persistence": {
+    "explicit_save": true,
+    "primary_value": "updated-during-outage",
+    "persistence_info": "# Persistence\nloading:0\nasync_loading:0\ncurrent_cow_peak:0\ncurrent_cow_size:0\ncurrent_cow_size_age:0\ncurrent_fork_perc:0.00\ncurrent_save_keys_processed:0\ncurrent_save_keys_total:0\nrdb_changes_since_last_save:191\nrdb_bgsave_in_progress:0\nrdb_last_save_time:1796863421\nrdb_last_bgsave_status:ok\nrdb_last_bgsave_time_sec:-1\nrdb_current_bgsave_time_sec:-1\nrdb_saves:0\nrdb_last_cow_size:0\nrdb_last_load_keys_expired:0\nrdb_last_load_keys_loaded:0\naof_enabled:1\naof_rewrite_in_progress:0\naof_rewrite_scheduled:0\naof_last_rewrite_time_sec:-1\naof_current_rewrite_time_sec:-1\naof_last_bgrewrite_status:ok\naof_rewrites:0\naof_rewrites_consecutive_failures:0\naof_last_write_status:ok\naof_last_cow_size:0\nmodule_fork_in_progress:0\nmodule_fork_last_cow_size:0\naof_current_size:30592\naof_base_size:89\naof_pending_rewrite:0\naof_buffer_length:0\naof_pending_bio_fsync:0\naof_delayed_fsync:0",
+    "result": "PASS"
+  }
+}

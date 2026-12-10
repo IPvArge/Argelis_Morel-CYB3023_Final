@@ -1,0 +1,338 @@
+processor-1  | psycopg.errors.RaiseException: T14 controlled cancellation failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+processor-1  | 2026-12-10 00:38:15,658 ERROR message_id=1796863090540-0 request_id=None processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 74, in main
+processor-1  |     if "cancellation_id" in fields: cancel(fields["cancellation_id"])
+processor-1  |                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 58, in cancel
+processor-1  |     conn.execute('UPDATE cancellations SET status=%s WHERE id=%s',('canceled' if changed else 'rejected',cid))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T14 controlled cancellation failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+processor-1  | 2026-12-10 00:38:16,670 ERROR message_id=1796863090540-0 request_id=None processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 74, in main
+processor-1  |     if "cancellation_id" in fields: cancel(fields["cancellation_id"])
+processor-1  |                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 58, in cancel
+processor-1  |     conn.execute('UPDATE cancellations SET status=%s WHERE id=%s',('canceled' if changed else 'rejected',cid))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T14 controlled cancellation failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+processor-1  | 2026-12-10 00:38:17,700 ERROR message_id=1796863090540-0 request_id=None processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 74, in main
+processor-1  |     if "cancellation_id" in fields: cancel(fields["cancellation_id"])
+processor-1  |                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 58, in cancel
+processor-1  |     conn.execute('UPDATE cancellations SET status=%s WHERE id=%s',('canceled' if changed else 'rejected',cid))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T14 controlled cancellation failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+processor-1  | 2026-12-10 00:38:18,713 ERROR message_id=1796863090540-0 request_id=None processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 74, in main
+processor-1  |     if "cancellation_id" in fields: cancel(fields["cancellation_id"])
+processor-1  |                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 58, in cancel
+processor-1  |     conn.execute('UPDATE cancellations SET status=%s WHERE id=%s',('canceled' if changed else 'rejected',cid))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T14 controlled cancellation failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+processor-1  | 2026-12-10 00:38:19,736 INFO message_id=1796863090540-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,744 INFO message_id=1796863091552-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,749 INFO message_id=1796863092572-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,755 INFO message_id=1796863093597-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,760 INFO message_id=1796863094621-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,765 INFO message_id=1796863095645-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,771 INFO message_id=1796863096664-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,776 INFO message_id=1796863097687-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,780 INFO message_id=1796863098706-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,784 INFO message_id=1796863099725-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,955 INFO message_id=1796863099950-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:42:38,744 INFO worker_started name=reservation-worker-1 stream=reservation_requests group=reservation_processors
+processor-1  | 2026-12-10 00:42:52,193 ERROR worker_loop_error
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 69, in main
+processor-1  |     batches = [(STREAM_KEY, claimed)] if claimed else redis_client.xreadgroup(CONSUMER_GROUP, worker_name, {STREAM_KEY: ">"}, count=10, block=5000)
+processor-1  |                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/commands/core.py", line 3996, in xreadgroup
+processor-1  |     return self.execute_command("XREADGROUP", *pieces)
+processor-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/client.py", line 623, in execute_command
+processor-1  |     return self._execute_command(*args, **options)
+processor-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/client.py", line 634, in _execute_command
+processor-1  |     return conn.retry.call_with_retry(
+processor-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/retry.py", line 92, in call_with_retry
+processor-1  |     raise error
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/retry.py", line 87, in call_with_retry
+processor-1  |     return do()
+processor-1  |            ^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/client.py", line 635, in <lambda>
+processor-1  |     lambda: self._send_command_parse_response(
+processor-1  |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/client.py", line 606, in _send_command_parse_response
+processor-1  |     return self.parse_response(conn, command_name, **options)
+processor-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/client.py", line 653, in parse_response
+processor-1  |     response = connection.read_response()
+processor-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/connection.py", line 644, in read_response
+processor-1  |     response = self._parser.read_response(disable_decoding=disable_decoding)
+processor-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/_parsers/resp2.py", line 15, in read_response
+processor-1  |     result = self._read_response(disable_decoding=disable_decoding)
+processor-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/_parsers/resp2.py", line 25, in _read_response
+processor-1  |     raw = self._buffer.readline()
+processor-1  |           ^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/_parsers/socket.py", line 115, in readline
+processor-1  |     self._read_from_socket()
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/_parsers/socket.py", line 68, in _read_from_socket
+processor-1  |     raise ConnectionError(SERVER_CLOSED_CONNECTION_ERROR)
+processor-1  | redis.exceptions.ConnectionError: Connection closed by server.
+notification-1  | ConnectionError
+api-1           | INFO:     172.21.0.1:55902 - "POST /api/reservations HTTP/1.1" 202 Accepted
+postgres-1      | CREATE TABLE
+postgres-1      | 
+redis-1         | 1:C 10 Dec 2026 00:32:08.993 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+redis-1         | 1:C 10 Dec 2026 00:32:08.993 * Redis version=7.4.12, bits=64, commit=00000000, modified=0, pid=1, just started
+redis-1         | 1:C 10 Dec 2026 00:32:08.993 * Configuration loaded
+postgres-1      | 
+api-1           | INFO:     172.21.0.1:55964 - "POST /api/reservations HTTP/1.1" 202 Accepted
+postgres-1      | /usr/local/bin/docker-entrypoint.sh: running /docker-entrypoint-initdb.d/02-seed.sql
+api-1           | INFO:     172.21.0.1:55918 - "POST /api/reservations HTTP/1.1" 202 Accepted
+redis-1         | 1:M 10 Dec 2026 00:32:08.994 * monotonic clock: POSIX clock_gettime
+redis-1         | 1:M 10 Dec 2026 00:32:08.996 * Running mode=standalone, port=6379.
+redis-1         | 1:M 10 Dec 2026 00:32:08.997 * Server initialized
+redis-1         | 1:M 10 Dec 2026 00:32:08.999 * Creating AOF base file appendonly.aof.1.base.rdb on server start
+postgres-1      | INSERT 0 3
+redis-1         | 1:M 10 Dec 2026 00:32:09.001 * Creating AOF incr file appendonly.aof.1.incr.aof on server start
+postgres-1      | INSERT 0 24
+postgres-1      | 
+redis-1         | 1:M 10 Dec 2026 00:32:09.001 * Ready to accept connections tcp
+redis-1         | 1:M 10 Dec 2026 00:38:09.284 * 100 changes in 300 seconds. Saving...
+redis-1         | 1:M 10 Dec 2026 00:38:09.284 * Background saving started by pid 451
+api-1           | INFO:     172.21.0.1:55824 - "POST /api/reservations HTTP/1.1" 202 Accepted
+redis-1         | 451:C 10 Dec 2026 00:38:09.287 * DB saved on disk
+postgres-1      | 
+postgres-1      | waiting for server to shut down....2026-12-10 00:32:09.120 UTC [48] LOG:  received fast shutdown request
+postgres-1      | 2026-12-10 00:32:09.120 UTC [48] LOG:  aborting any active transactions
+postgres-1      | 2026-12-10 00:32:09.122 UTC [48] LOG:  background worker "logical replication launcher" (PID 54) exited with exit code 1
+redis-1         | 451:C 10 Dec 2026 00:38:09.287 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+redis-1         | 1:M 10 Dec 2026 00:38:09.390 * Background saving terminated with success
+redis-1         | 1:signal-handler (1796863372) Received SIGTERM scheduling shutdown...
+redis-1         | 1:M 10 Dec 2026 00:42:52.190 * User requested shutdown...
+redis-1         | 1:M 10 Dec 2026 00:42:52.190 * Calling fsync() on the AOF file.
+redis-1         | 1:M 10 Dec 2026 00:42:52.190 * Saving the final RDB snapshot before exiting.
+redis-1         | 1:M 10 Dec 2026 00:42:52.191 * DB saved on disk
+redis-1         | 1:M 10 Dec 2026 00:42:52.191 # Redis is now ready to exit, bye bye...
+redis-1         | 1:C 10 Dec 2026 00:42:52.366 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+redis-1         | 1:C 10 Dec 2026 00:42:52.366 * Redis version=7.4.12, bits=64, commit=00000000, modified=0, pid=1, just started
+redis-1         | 1:C 10 Dec 2026 00:42:52.366 * Configuration loaded
+redis-1         | 1:M 10 Dec 2026 00:42:52.367 * monotonic clock: POSIX clock_gettime
+postgres-1      | 2026-12-10 00:32:09.122 UTC [49] LOG:  shutting down
+postgres-1      | 2026-12-10 00:32:09.123 UTC [49] LOG:  checkpoint starting: shutdown immediate
+postgres-1      | 2026-12-10 00:32:09.158 UTC [49] LOG:  checkpoint complete: wrote 959 buffers (5.9%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.011 s, sync=0.022 s, total=0.036 s; sync files=334, longest=0.010 s, average=0.001 s; distance=4530 kB, estimate=4530 kB; lsn=0/1971180, redo lsn=0/1971180
+redis-1         | 1:M 10 Dec 2026 00:42:52.367 * Running mode=standalone, port=6379.
+redis-1         | 1:M 10 Dec 2026 00:42:52.367 * Server initialized
+postgres-1      | 2026-12-10 00:32:09.163 UTC [48] LOG:  database system is shut down
+postgres-1      |  done
+postgres-1      | server stopped
+postgres-1      | 
+postgres-1      | PostgreSQL init process complete; ready for start up.
+redis-1         | 1:M 10 Dec 2026 00:42:52.369 * Reading RDB base file on AOF loading...
+postgres-1      | 
+redis-1         | 1:M 10 Dec 2026 00:42:52.369 * Loading RDB produced by version 7.4.12
+redis-1         | 1:M 10 Dec 2026 00:42:52.369 * RDB age 644 seconds
+redis-1         | 1:M 10 Dec 2026 00:42:52.369 * RDB memory usage when created 0.94 Mb
+redis-1         | 1:M 10 Dec 2026 00:42:52.369 * RDB is base AOF
+redis-1         | 1:M 10 Dec 2026 00:42:52.369 * Done loading RDB, keys loaded: 0, keys expired: 0.
+redis-1         | 1:M 10 Dec 2026 00:42:52.369 * DB loaded from base file appendonly.aof.1.base.rdb: 0.001 seconds
+redis-1         | 1:M 10 Dec 2026 00:42:52.370 * DB loaded from incr file appendonly.aof.1.incr.aof: 0.001 seconds
+redis-1         | 1:M 10 Dec 2026 00:42:52.370 * DB loaded from append only file: 0.003 seconds
+redis-1         | 1:M 10 Dec 2026 00:42:52.370 * Opening AOF incr file appendonly.aof.1.incr.aof on server start
+redis-1         | 1:M 10 Dec 2026 00:42:52.370 * Ready to accept connections tcp
+api-1           | INFO:     172.21.0.1:55828 - "POST /api/reservations HTTP/1.1" 202 Accepted
+postgres-1      | 2026-12-10 00:32:09.248 UTC [1] LOG:  starting PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+postgres-1      | 2026-12-10 00:32:09.248 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+postgres-1      | 2026-12-10 00:32:09.248 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+postgres-1      | 2026-12-10 00:32:09.249 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+postgres-1      | 2026-12-10 00:32:09.252 UTC [68] LOG:  database system was shut down at 2026-12-10 00:32:09 UTC
+api-1           | INFO:     172.21.0.1:55864 - "POST /api/reservations HTTP/1.1" 202 Accepted
+postgres-1      | 2026-12-10 00:32:09.257 UTC [1] LOG:  database system is ready to accept connections
+postgres-1      | 2026-12-10 00:37:09.415 UTC [66] LOG:  checkpoint starting: time
+postgres-1      | 2026-12-10 00:37:16.804 UTC [66] LOG:  checkpoint complete: wrote 75 buffers (0.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=7.376 s, sync=0.004 s, total=7.390 s; sync files=29, longest=0.003 s, average=0.001 s; distance=288 kB, estimate=288 kB; lsn=0/19B91F8, redo lsn=0/19B91C0
+postgres-1      | 2026-12-10 00:37:56.112 UTC [1276] ERROR:  T04 controlled transaction failure
+postgres-1      | 2026-12-10 00:37:56.112 UTC [1276] CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+postgres-1      | 2026-12-10 00:37:56.112 UTC [1276] STATEMENT:  UPDATE reservation_requests SET status=$1,result_message=$2,processed_at=NOW() WHERE request_id=$3
+postgres-1      | 2026-12-10 00:37:57.131 UTC [1287] ERROR:  T04 controlled transaction failure
+postgres-1      | 2026-12-10 00:37:57.131 UTC [1287] CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+postgres-1      | 2026-12-10 00:37:57.131 UTC [1287] STATEMENT:  UPDATE reservation_requests SET status=$1,result_message=$2,processed_at=NOW() WHERE request_id=$3
+postgres-1      | 2026-12-10 00:37:58.158 UTC [1290] ERROR:  T04 controlled transaction failure
+api-1           | INFO:     172.21.0.1:55844 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:55898 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:55982 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:55888 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:55924 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:55972 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:55814 - "POST /api/reservations HTTP/1.1" 202 Accepted
+postgres-1      | 2026-12-10 00:37:58.158 UTC [1290] CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+postgres-1      | 2026-12-10 00:37:58.158 UTC [1290] STATEMENT:  UPDATE reservation_requests SET status=$1,result_message=$2,processed_at=NOW() WHERE request_id=$3
+postgres-1      | 2026-12-10 00:37:59.182 UTC [1293] ERROR:  T04 controlled transaction failure
+postgres-1      | 2026-12-10 00:37:59.182 UTC [1293] CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+postgres-1      | 2026-12-10 00:37:59.182 UTC [1293] STATEMENT:  UPDATE reservation_requests SET status=$1,result_message=$2,processed_at=NOW() WHERE request_id=$3
+postgres-1      | 2026-12-10 00:38:00.213 UTC [1296] ERROR:  T04 controlled transaction failure
+postgres-1      | 2026-12-10 00:38:00.213 UTC [1296] CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+postgres-1      | 2026-12-10 00:38:00.213 UTC [1296] STATEMENT:  UPDATE reservation_requests SET status=$1,result_message=$2,processed_at=NOW() WHERE request_id=$3
+postgres-1      | 2026-12-10 00:38:01.242 UTC [1299] ERROR:  T04 controlled transaction failure
+postgres-1      | 2026-12-10 00:38:01.242 UTC [1299] CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+postgres-1      | 2026-12-10 00:38:01.242 UTC [1299] STATEMENT:  UPDATE reservation_requests SET status=$1,result_message=$2,processed_at=NOW() WHERE request_id=$3
+postgres-1      | 2026-12-10 00:38:02.264 UTC [1310] ERROR:  T04 controlled transaction failure
+api-1           | INFO:     172.21.0.1:55934 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:55996 - "GET /api/reservations/9755f10d-2b4d-4fc3-ba54-fcdd4e435f46 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56000 - "GET /api/reservations/9755f10d-2b4d-4fc3-ba54-fcdd4e435f46 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56006 - "GET /api/reservations/8c5c811f-2379-48d0-a2e8-167166620772 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56008 - "GET /api/reservations/6e4c8159-a56c-4ffb-8c95-2207a450fc2e HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56018 - "GET /api/reservations/06ed3946-3d22-4f64-b2f7-8b24902d9ee7 HTTP/1.1" 200 OK
+postgres-1      | 2026-12-10 00:38:02.264 UTC [1310] CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+api-1           | INFO:     172.21.0.1:56030 - "GET /api/reservations/52666db4-6566-4124-a1f2-321661b19333 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56036 - "GET /api/reservations/6f524b3d-9f70-4c74-be4e-40df139f9b30 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56040 - "GET /api/reservations/5c399920-8cfa-4880-9854-28c4bb47f0c2 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56050 - "GET /api/reservations/97f241ba-6fcb-4f3f-a287-b575df9eadde HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56058 - "GET /api/reservations/60726f9f-e674-427e-a65b-7ee9653f9f55 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56068 - "GET /api/reservations/9d1b5c11-3eee-43aa-ad35-3d8aaf8a9d0a HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56070 - "GET /api/reservations/fb86aa49-51fa-44d1-9cda-eb9842b0756b HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56076 - "GET /api/reservations/0c8e6a3d-8745-4651-be6c-f7651b39ae0a HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56080 - "GET /api/reservations/3393dd19-d585-4df7-a5b1-40070b480a40 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56088 - "GET /api/reservations/f9b60e16-669c-48ec-a098-d0437942f2ea HTTP/1.1" 200 OK
+postgres-1      | 2026-12-10 00:38:02.264 UTC [1310] STATEMENT:  UPDATE reservation_requests SET status=$1,result_message=$2,processed_at=NOW() WHERE request_id=$3
+postgres-1      | 2026-12-10 00:38:03.292 UTC [1313] ERROR:  T04 controlled transaction failure
+postgres-1      | 2026-12-10 00:38:03.292 UTC [1313] CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+postgres-1      | 2026-12-10 00:38:03.292 UTC [1313] STATEMENT:  UPDATE reservation_requests SET status=$1,result_message=$2,processed_at=NOW() WHERE request_id=$3
+postgres-1      | 2026-12-10 00:38:04.305 UTC [1317] ERROR:  T04 controlled transaction failure
+postgres-1      | 2026-12-10 00:38:04.305 UTC [1317] CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+postgres-1      | 2026-12-10 00:38:04.305 UTC [1317] STATEMENT:  UPDATE reservation_requests SET status=$1,result_message=$2,processed_at=NOW() WHERE request_id=$3
+postgres-1      | 2026-12-10 00:38:10.544 UTC [1551] ERROR:  T14 controlled cancellation failure
+postgres-1      | 2026-12-10 00:38:10.544 UTC [1551] CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+api-1           | INFO:     172.21.0.1:56096 - "GET /api/reservations/8d35d6b8-c629-41e1-a3cd-90fd903ad227 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56098 - "GET /api/reservations/c037de2f-e578-47d2-bff5-0c42db9447e1 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56102 - "GET /api/reservations/918296f5-2933-4184-b7ed-068362eafc82 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56112 - "GET /api/reservations/6790c8e6-c461-4020-a749-2031ca226e3a HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56128 - "GET /api/reservations/7853a69c-e834-4bc1-89e7-c6052659a5ae HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56144 - "GET /api/reservations/d3ee128e-2154-4de0-b9ce-bd7cb9b8e417 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56150 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:56154 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:56170 - "GET /api/reservations/92be4b67-bd26-4dcd-96c0-04fac401959f HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:58102 - "POST /api/reservations HTTP/1.1" 404 Not Found
+api-1           | INFO:     172.21.0.1:58104 - "POST /api/reservations HTTP/1.1" 404 Not Found
+api-1           | INFO:     172.21.0.1:58108 - "POST /api/reservations HTTP/1.1" 422 Unprocessable Entity
+api-1           | INFO:     172.21.0.1:58120 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:58136 - "GET /api/reservations/f046796d-fe43-40d8-a0d5-6b491520dce3 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:58146 - "GET /api/reservations/f046796d-fe43-40d8-a0d5-6b491520dce3 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:59958 - "POST /api/reservations HTTP/1.1" 202 Accepted
+postgres-1      | 2026-12-10 00:38:10.544 UTC [1551] STATEMENT:  UPDATE cancellations SET status=$1 WHERE id=$2
+api-1           | INFO:     172.21.0.1:64520 - "GET /api/reservations/c3fa4407-cbde-47c2-9756-7e979736721c HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:64528 - "GET /api/reservations/c3fa4407-cbde-47c2-9756-7e979736721c HTTP/1.1" 200 OK
+postgres-1      | 2026-12-10 00:38:11.560 UTC [1559] ERROR:  T14 controlled cancellation failure
+postgres-1      | 2026-12-10 00:38:11.560 UTC [1559] CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+postgres-1      | 2026-12-10 00:38:11.560 UTC [1559] STATEMENT:  UPDATE cancellations SET status=$1 WHERE id=$2
+postgres-1      | 2026-12-10 00:38:12.580 UTC [1564] ERROR:  T14 controlled cancellation failure
+postgres-1      | 2026-12-10 00:38:12.580 UTC [1564] CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+postgres-1      | 2026-12-10 00:38:12.580 UTC [1564] STATEMENT:  UPDATE cancellations SET status=$1 WHERE id=$2
+postgres-1      | 2026-12-10 00:38:13.610 UTC [1567] ERROR:  T14 controlled cancellation failure
+api-1           | INFO:     172.21.0.1:64532 - "GET /api/reservations/c3fa4407-cbde-47c2-9756-7e979736721c HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:64538 - "GET /api/reservations/c3fa4407-cbde-47c2-9756-7e979736721c HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:64544 - "POST /api/cancellations/3064dc4f-94fe-47f5-89bd-5a52e8c40423 HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:64558 - "GET /api/cancellations/344dae35-c74f-4bdc-8405-6d5e319c0e60 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:64568 - "GET /api/cancellations/344dae35-c74f-4bdc-8405-6d5e319c0e60 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:64608 - "POST /api/cancellations/62536e3c-0812-4ee1-90c5-28fabeee1f4d HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:64578 - "POST /api/cancellations/62536e3c-0812-4ee1-90c5-28fabeee1f4d HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:64580 - "POST /api/cancellations/62536e3c-0812-4ee1-90c5-28fabeee1f4d HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:64610 - "POST /api/cancellations/62536e3c-0812-4ee1-90c5-28fabeee1f4d HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:64612 - "POST /api/cancellations/62536e3c-0812-4ee1-90c5-28fabeee1f4d HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:64634 - "GET /api/cancellations/646383c8-fc8d-4825-ba0f-ac8cdaf6132b HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:64638 - "GET /api/cancellations/646383c8-fc8d-4825-ba0f-ac8cdaf6132b HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:64642 - "GET /api/cancellations/e3faffe8-5c5f-4ea3-b0fd-db4388b6eb30 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:64646 - "GET /api/cancellations/078bb50d-6166-47e5-b03b-3802fa15efbb HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:64650 - "GET /api/cancellations/4a493523-6408-44b2-8b0a-2dbac0400774 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:64654 - "GET /api/cancellations/1a66bb8f-ed00-4af8-b6b2-90a8f7aa2693 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:64656 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:64670 - "GET /api/reservations/d0592a19-6a96-4728-9845-7155ab1dcb5a HTTP/1.1" 200 OK
+postgres-1      | 2026-12-10 00:38:13.610 UTC [1567] CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+postgres-1      | 2026-12-10 00:38:13.610 UTC [1567] STATEMENT:  UPDATE cancellations SET status=$1 WHERE id=$2
+postgres-1      | 2026-12-10 00:38:14.630 UTC [1570] ERROR:  T14 controlled cancellation failure
+postgres-1      | 2026-12-10 00:38:14.630 UTC [1570] CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+api-1           | INFO:     172.21.0.1:64684 - "GET /api/reservations/d0592a19-6a96-4728-9845-7155ab1dcb5a HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:64698 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:64708 - "GET /api/reservations/6849098e-e9f4-4fc7-9a46-96a6b7b561ee HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:64718 - "POST /api/cancellations/4aa2e4e5-3e76-4751-92da-6ff90d727997 HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:64720 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:64734 - "GET /api/cancellations/cb9af699-75a4-49a9-a0a2-ee3195199848 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:64748 - "GET /api/cancellations/cb9af699-75a4-49a9-a0a2-ee3195199848 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:64758 - "GET /api/reservations/cd7af445-69d5-4a2b-9912-54f425e18a0b HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:64768 - "POST /api/cancellations/49b21588-4911-4a7f-ae1d-aedfe9e51ce7 HTTP/1.1" 404 Not Found
+postgres-1      | 2026-12-10 00:38:14.630 UTC [1570] STATEMENT:  UPDATE cancellations SET status=$1 WHERE id=$2
+api-1           | INFO:     172.21.0.1:64780 - "POST /api/cancellations/4aa2e4e5-3e76-4751-92da-6ff90d727997 HTTP/1.1" 202 Accepted
+postgres-1      | 2026-12-10 00:38:15.657 UTC [1573] ERROR:  T14 controlled cancellation failure
+postgres-1      | 2026-12-10 00:38:15.657 UTC [1573] CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+postgres-1      | 2026-12-10 00:38:15.657 UTC [1573] STATEMENT:  UPDATE cancellations SET status=$1 WHERE id=$2
+postgres-1      | 2026-12-10 00:38:16.670 UTC [1584] ERROR:  T14 controlled cancellation failure
+postgres-1      | 2026-12-10 00:38:16.670 UTC [1584] CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+postgres-1      | 2026-12-10 00:38:16.670 UTC [1584] STATEMENT:  UPDATE cancellations SET status=$1 WHERE id=$2
+api-1           | INFO:     172.21.0.1:64792 - "GET /api/cancellations/8e7f78da-e18f-4c83-890a-af7dd41bb269 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:61860 - "POST /api/cancellations/601772d8-fc56-4b9d-8549-1c4d869c2715 HTTP/1.1" 202 Accepted
+postgres-1      | 2026-12-10 00:38:17.699 UTC [1587] ERROR:  T14 controlled cancellation failure
+postgres-1      | 2026-12-10 00:38:17.699 UTC [1587] CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+postgres-1      | 2026-12-10 00:38:17.699 UTC [1587] STATEMENT:  UPDATE cancellations SET status=$1 WHERE id=$2
+postgres-1      | 2026-12-10 00:38:18.713 UTC [1597] ERROR:  T14 controlled cancellation failure
+postgres-1      | 2026-12-10 00:38:18.713 UTC [1597] CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+api-1           | INFO:     172.21.0.1:61868 - "GET /api/cancellations/8eee3ca7-b60d-4f88-ba73-0eb4f3009858 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:61872 - "GET /api/cancellations/8eee3ca7-b60d-4f88-ba73-0eb4f3009858 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:61882 - "GET /api/cancellations/8eee3ca7-b60d-4f88-ba73-0eb4f3009858 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:61894 - "GET /api/cancellations/8eee3ca7-b60d-4f88-ba73-0eb4f3009858 HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:61910 - "POST /api/cancellations/601772d8-fc56-4b9d-8549-1c4d869c2715 HTTP/1.1" 202 Accepted
+api-1           | INFO:     172.21.0.1:61918 - "GET /api/cancellations/f5e6e5f4-c4e5-4867-9403-280865c5e88d HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:55664 - "GET /health HTTP/1.1" 200 OK
+postgres-1      | 2026-12-10 00:38:18.713 UTC [1597] STATEMENT:  UPDATE cancellations SET status=$1 WHERE id=$2
+api-1           | INFO:     Shutting down
+api-1           | INFO:     Waiting for application shutdown.
+postgres-1      | 2026-12-10 00:42:09.874 UTC [66] LOG:  checkpoint starting: time
+api-1           | INFO:     Application shutdown complete.
+api-1           | INFO:     Finished server process [1]
+api-1           | INFO:     Started server process [1]
+api-1           | INFO:     Waiting for application startup.
+api-1           | INFO:     Application startup complete.
+api-1           | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+api-1           | INFO:     172.21.0.1:55672 - "GET /health HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:62494 - "GET /health HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:62502 - "GET /health HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:56730 - "GET /health HTTP/1.1" 200 OK
+postgres-1      | 2026-12-10 00:42:17.021 UTC [66] LOG:  checkpoint complete: wrote 72 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=7.127 s, sync=0.010 s, total=7.148 s; sync files=55, longest=0.003 s, average=0.001 s; distance=262 kB, estimate=285 kB; lsn=0/19FAAE0, redo lsn=0/19FAAA8
+postgres-1      | 2026-12-10 00:42:44.354 UTC [1] LOG:  received fast shutdown request
+postgres-1      | 2026-12-10 00:42:44.354 UTC [1] LOG:  aborting any active transactions
+postgres-1      | 2026-12-10 00:42:44.355 UTC [1] LOG:  background worker "logical replication launcher" (PID 71) exited with exit code 1
+postgres-1      | 2026-12-10 00:42:44.355 UTC [66] LOG:  shutting down
+postgres-1      | 2026-12-10 00:42:44.356 UTC [66] LOG:  checkpoint starting: shutdown immediate
+api-1           | INFO:     172.21.0.1:56740 - "GET /health HTTP/1.1" 503 Service Unavailable
+postgres-1      | 2026-12-10 00:42:44.358 UTC [66] LOG:  checkpoint complete: wrote 0 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.003 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=256 kB; lsn=0/19FAB90, redo lsn=0/19FAB90
+postgres-1      | 2026-12-10 00:42:44.360 UTC [1] LOG:  database system is shut down
+api-1           | INFO:     172.21.0.1:56742 - "GET /health HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:57022 - "GET /health HTTP/1.1" 200 OK
+api-1           | INFO:     172.21.0.1:57030 - "GET /health HTTP/1.1" 200 OK
+postgres-1      | 
+postgres-1      | PostgreSQL Database directory appears to contain a database; Skipping initialization
+postgres-1      | 
+postgres-1      | 2026-12-10 00:42:44.531 UTC [1] LOG:  starting PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+postgres-1      | 2026-12-10 00:42:44.532 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+postgres-1      | 2026-12-10 00:42:44.532 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+postgres-1      | 2026-12-10 00:42:44.535 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+postgres-1      | 2026-12-10 00:42:44.544 UTC [29] LOG:  database system was shut down at 2026-12-10 00:42:44 UTC
+postgres-1      | 2026-12-10 00:42:44.550 UTC [1] LOG:  database system is ready to accept connections

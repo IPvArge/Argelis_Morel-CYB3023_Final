@@ -1,0 +1,927 @@
+INCIDENT: Miami Heat capacity dispute
+
+=== Historical evidence: T01 ===
+{
+  "prediction": "5 confirmed and 15 rejected",
+  "confirmed": 5,
+  "rejected": 15,
+  "before": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         0\n EVT-HEAT  |       30 |         0\n EVT-WWE   |       16 |         0\n(3 rows)\n\n",
+  "after": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         0\n EVT-HEAT  |        5 |         5\n EVT-WWE   |       16 |         0\n(3 rows)\n\n",
+  "requests": [
+    {
+      "request_id": "9755f10d-2b4d-4fc3-ba54-fcdd4e435f46",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1001",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.545235+00:00",
+      "processed_at": "2026-12-10T00:36:26.629575+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "8c5c811f-2379-48d0-a2e8-167166620772",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1002",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.546846+00:00",
+      "processed_at": "2026-12-10T00:36:26.617966+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "6e4c8159-a56c-4ffb-8c95-2207a450fc2e",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1003",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.530039+00:00",
+      "processed_at": "2026-12-10T00:36:26.574368+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "06ed3946-3d22-4f64-b2f7-8b24902d9ee7",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1004",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.536454+00:00",
+      "processed_at": "2026-12-10T00:36:26.577871+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "52666db4-6566-4124-a1f2-321661b19333",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1005",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.525655+00:00",
+      "processed_at": "2026-12-10T00:36:26.602990+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "6f524b3d-9f70-4c74-be4e-40df139f9b30",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1006",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.536320+00:00",
+      "processed_at": "2026-12-10T00:36:26.592196+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "5c399920-8cfa-4880-9854-28c4bb47f0c2",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1007",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.536168+00:00",
+      "processed_at": "2026-12-10T00:36:26.599297+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "97f241ba-6fcb-4f3f-a287-b575df9eadde",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1008",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.546409+00:00",
+      "processed_at": "2026-12-10T00:36:26.621519+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "60726f9f-e674-427e-a65b-7ee9653f9f55",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1009",
+      "status": "confirmed",
+      "result_message": "Reservation confirmed.",
+      "created_at": "2026-12-10T00:36:26.526377+00:00",
+      "processed_at": "2026-12-10T00:36:26.566420+00:00",
+      "reservation_id": "81629c10-2ec0-4db9-97dc-31f69dec252b"
+    },
+    {
+      "request_id": "9d1b5c11-3eee-43aa-ad35-3d8aaf8a9d0a",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1010",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.541176+00:00",
+      "processed_at": "2026-12-10T00:36:26.614429+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "fb86aa49-51fa-44d1-9cda-eb9842b0756b",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1011",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.550200+00:00",
+      "processed_at": "2026-12-10T00:36:26.633766+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "0c8e6a3d-8745-4651-be6c-f7651b39ae0a",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1012",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.535467+00:00",
+      "processed_at": "2026-12-10T00:36:26.581426+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "3393dd19-d585-4df7-a5b1-40070b480a40",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1013",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.547848+00:00",
+      "processed_at": "2026-12-10T00:36:26.625559+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "f9b60e16-669c-48ec-a098-d0437942f2ea",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1014",
+      "status": "confirmed",
+      "result_message": "Reservation confirmed.",
+      "created_at": "2026-12-10T00:36:26.521527+00:00",
+      "processed_at": "2026-12-10T00:36:26.538459+00:00",
+      "reservation_id": "708bf60a-fd1f-4a99-af1b-a6757298c8a4"
+    },
+    {
+      "request_id": "8d35d6b8-c629-41e1-a3cd-90fd903ad227",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1015",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.535396+00:00",
+      "processed_at": "2026-12-10T00:36:26.585022+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "c037de2f-e578-47d2-bff5-0c42db9447e1",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1016",
+      "status": "confirmed",
+      "result_message": "Reservation confirmed.",
+      "created_at": "2026-12-10T00:36:26.518364+00:00",
+      "processed_at": "2026-12-10T00:36:26.555275+00:00",
+      "reservation_id": "3064dc4f-94fe-47f5-89bd-5a52e8c40423"
+    },
+    {
+      "request_id": "918296f5-2933-4184-b7ed-068362eafc82",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1017",
+      "status": "confirmed",
+      "result_message": "Reservation confirmed.",
+      "created_at": "2026-12-10T00:36:26.526274+00:00",
+      "processed_at": "2026-12-10T00:36:26.561432+00:00",
+      "reservation_id": "fa72b690-372d-4514-a9f8-f7d728e58907"
+    },
+    {
+      "request_id": "6790c8e6-c461-4020-a749-2031ca226e3a",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1018",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.542647+00:00",
+      "processed_at": "2026-12-10T00:36:26.609616+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "7853a69c-e834-4bc1-89e7-c6052659a5ae",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1019",
+      "status": "confirmed",
+      "result_message": "Reservation confirmed.",
+      "created_at": "2026-12-10T00:36:26.529061+00:00",
+      "processed_at": "2026-12-10T00:36:26.570519+00:00",
+      "reservation_id": "62536e3c-0812-4ee1-90c5-28fabeee1f4d"
+    },
+    {
+      "request_id": "d3ee128e-2154-4de0-b9ce-bd7cb9b8e417",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1020",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.531488+00:00",
+      "processed_at": "2026-12-10T00:36:26.588603+00:00",
+      "reservation_id": null
+    }
+  ],
+  "result": "PASS"
+}
+
+=== Historical evidence: T02 ===
+{
+  "prediction": "Same request ID and unchanged capacity",
+  "original": {
+    "request_id": "60726f9f-e674-427e-a65b-7ee9653f9f55",
+    "event_id": "EVT-HEAT",
+    "attendee_id": "ATT-1009",
+    "status": "confirmed",
+    "result_message": "Reservation confirmed.",
+    "created_at": "2026-12-10T00:36:26.526377+00:00",
+    "processed_at": "2026-12-10T00:36:26.566420+00:00",
+    "reservation_id": "81629c10-2ec0-4db9-97dc-31f69dec252b"
+  },
+  "duplicate": {
+    "request_id": "60726f9f-e674-427e-a65b-7ee9653f9f55",
+    "status": "confirmed",
+    "message": "Reservation confirmed.",
+    "duplicate_submission": true
+  },
+  "before": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         0\n EVT-HEAT  |        5 |         5\n EVT-WWE   |       16 |         0\n(3 rows)\n\n",
+  "after": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         0\n EVT-HEAT  |        5 |         5\n EVT-WWE   |       16 |         0\n(3 rows)\n\n",
+  "result": "PASS"
+}
+
+=== Historical evidence: T03 ===
+{
+  "prediction": "Separate request rejected as duplicate",
+  "response": {
+    "request_id": "92be4b67-bd26-4dcd-96c0-04fac401959f",
+    "event_id": "EVT-HEAT",
+    "attendee_id": "ATT-1009",
+    "status": "rejected",
+    "result_message": "Attendee already has a confirmed reservation for this event.",
+    "created_at": "2026-12-10T00:36:27.726488+00:00",
+    "processed_at": "2026-12-10T00:36:27.731257+00:00",
+    "reservation_id": null
+  },
+  "before": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         0\n EVT-HEAT  |        5 |         5\n EVT-WWE   |       16 |         0\n(3 rows)\n\n",
+  "after": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         0\n EVT-HEAT  |        5 |         5\n EVT-WWE   |       16 |         0\n(3 rows)\n\n",
+  "result": "PASS"
+}
+
+=== Historical evidence: T10 ===
+{
+  "reservation_id": "3064dc4f-94fe-47f5-89bd-5a52e8c40423",
+  "prediction": "Exactly one seat returned",
+  "before": 5,
+  "after": 4,
+  "response": {
+    "id": "344dae35-c74f-4bdc-8405-6d5e319c0e60",
+    "reservation_id": "3064dc4f-94fe-47f5-89bd-5a52e8c40423",
+    "status": "canceled",
+    "created_at": "2026-12-10T00:38:06.101277+00:00"
+  },
+  "result": "PASS"
+}
+
+=== Historical evidence: T11 ===
+{
+  "reservation_id": "62536e3c-0812-4ee1-90c5-28fabeee1f4d",
+  "prediction": "Only one cancellation returns a seat",
+  "before": 4,
+  "after": 3,
+  "responses": [
+    {
+      "id": "646383c8-fc8d-4825-ba0f-ac8cdaf6132b",
+      "reservation_id": "62536e3c-0812-4ee1-90c5-28fabeee1f4d",
+      "status": "rejected",
+      "created_at": "2026-12-10T00:38:06.985019+00:00"
+    },
+    {
+      "id": "e3faffe8-5c5f-4ea3-b0fd-db4388b6eb30",
+      "reservation_id": "62536e3c-0812-4ee1-90c5-28fabeee1f4d",
+      "status": "canceled",
+      "created_at": "2026-12-10T00:38:06.983719+00:00"
+    },
+    {
+      "id": "078bb50d-6166-47e5-b03b-3802fa15efbb",
+      "reservation_id": "62536e3c-0812-4ee1-90c5-28fabeee1f4d",
+      "status": "rejected",
+      "created_at": "2026-12-10T00:38:06.986736+00:00"
+    },
+    {
+      "id": "4a493523-6408-44b2-8b0a-2dbac0400774",
+      "reservation_id": "62536e3c-0812-4ee1-90c5-28fabeee1f4d",
+      "status": "rejected",
+      "created_at": "2026-12-10T00:38:06.984054+00:00"
+    },
+    {
+      "id": "1a66bb8f-ed00-4af8-b6b2-90a8f7aa2693",
+      "reservation_id": "62536e3c-0812-4ee1-90c5-28fabeee1f4d",
+      "status": "rejected",
+      "created_at": "2026-12-10T00:38:06.985759+00:00"
+    }
+  ],
+  "result": "PASS"
+}
+
+=== Historical evidence: T12 ===
+{
+  "prediction": "No overselling during competing operations",
+  "reservation_id": "4aa2e4e5-3e76-4751-92da-6ff90d727997",
+  "attendee": "ATT-1003",
+  "before": 5,
+  "after": 5,
+  "cancellation": {
+    "id": "cb9af699-75a4-49a9-a0a2-ee3195199848",
+    "reservation_id": "4aa2e4e5-3e76-4751-92da-6ff90d727997",
+    "status": "canceled",
+    "created_at": "2026-12-10T00:38:09.211804+00:00"
+  },
+  "reservation": {
+    "request_id": "cd7af445-69d5-4a2b-9912-54f425e18a0b",
+    "event_id": "EVT-HEAT",
+    "attendee_id": "ATT-1003",
+    "status": "confirmed",
+    "result_message": "Reservation confirmed.",
+    "created_at": "2026-12-10T00:38:09.211845+00:00",
+    "processed_at": "2026-12-10T00:38:09.224464+00:00",
+    "reservation_id": "838b1f65-58bc-4d8d-afc0-ddc467089b7d"
+  },
+  "result": "PASS"
+}
+
+=== Historical evidence: T14 ===
+{
+  "prediction": "Rollback followed by one successful seat return",
+  "reservation_id": "601772d8-fc56-4b9d-8549-1c4d869c2715",
+  "before": 5,
+  "during_failure": 5,
+  "pending": {
+    "id": "8eee3ca7-b60d-4f88-ba73-0eb4f3009858",
+    "reservation_id": "601772d8-fc56-4b9d-8549-1c4d869c2715",
+    "status": "pending",
+    "created_at": "2026-12-10T00:38:10.539558+00:00"
+  },
+  "recovered": {
+    "id": "8eee3ca7-b60d-4f88-ba73-0eb4f3009858",
+    "reservation_id": "601772d8-fc56-4b9d-8549-1c4d869c2715",
+    "status": "canceled",
+    "created_at": "2026-12-10T00:38:10.539558+00:00"
+  },
+  "repeated": {
+    "id": "f5e6e5f4-c4e5-4867-9403-280865c5e88d",
+    "reservation_id": "601772d8-fc56-4b9d-8549-1c4d869c2715",
+    "status": "rejected",
+    "created_at": "2026-12-10T00:38:19.949751+00:00"
+  },
+  "after": 4,
+  "failure_logged": true,
+  "result": "PASS"
+}
+
+=== Reservation request history ===
+              request_id              | attendee_id |  status   |                        result_message                        |          created_at           |         processed_at          
+--------------------------------------+-------------+-----------+--------------------------------------------------------------+-------------------------------+-------------------------------
+ c037de2f-e578-47d2-bff5-0c42db9447e1 | ATT-1016    | confirmed | Reservation confirmed.                                       | 2026-12-10 00:36:26.518364+00 | 2026-12-10 00:36:26.555275+00
+ f9b60e16-669c-48ec-a098-d0437942f2ea | ATT-1014    | confirmed | Reservation confirmed.                                       | 2026-12-10 00:36:26.521527+00 | 2026-12-10 00:36:26.538459+00
+ 52666db4-6566-4124-a1f2-321661b19333 | ATT-1005    | rejected  | Event is full; no seat was reserved.                         | 2026-12-10 00:36:26.525655+00 | 2026-12-10 00:36:26.60299+00
+ 918296f5-2933-4184-b7ed-068362eafc82 | ATT-1017    | confirmed | Reservation confirmed.                                       | 2026-12-10 00:36:26.526274+00 | 2026-12-10 00:36:26.561432+00
+ 60726f9f-e674-427e-a65b-7ee9653f9f55 | ATT-1009    | confirmed | Reservation confirmed.                                       | 2026-12-10 00:36:26.526377+00 | 2026-12-10 00:36:26.56642+00
+ 7853a69c-e834-4bc1-89e7-c6052659a5ae | ATT-1019    | confirmed | Reservation confirmed.                                       | 2026-12-10 00:36:26.529061+00 | 2026-12-10 00:36:26.570519+00
+ 6e4c8159-a56c-4ffb-8c95-2207a450fc2e | ATT-1003    | rejected  | Event is full; no seat was reserved.                         | 2026-12-10 00:36:26.530039+00 | 2026-12-10 00:36:26.574368+00
+ d3ee128e-2154-4de0-b9ce-bd7cb9b8e417 | ATT-1020    | rejected  | Event is full; no seat was reserved.                         | 2026-12-10 00:36:26.531488+00 | 2026-12-10 00:36:26.588603+00
+ 8d35d6b8-c629-41e1-a3cd-90fd903ad227 | ATT-1015    | rejected  | Event is full; no seat was reserved.                         | 2026-12-10 00:36:26.535396+00 | 2026-12-10 00:36:26.585022+00
+ 0c8e6a3d-8745-4651-be6c-f7651b39ae0a | ATT-1012    | rejected  | Event is full; no seat was reserved.                         | 2026-12-10 00:36:26.535467+00 | 2026-12-10 00:36:26.581426+00
+ 5c399920-8cfa-4880-9854-28c4bb47f0c2 | ATT-1007    | rejected  | Event is full; no seat was reserved.                         | 2026-12-10 00:36:26.536168+00 | 2026-12-10 00:36:26.599297+00
+ 6f524b3d-9f70-4c74-be4e-40df139f9b30 | ATT-1006    | rejected  | Event is full; no seat was reserved.                         | 2026-12-10 00:36:26.53632+00  | 2026-12-10 00:36:26.592196+00
+ 06ed3946-3d22-4f64-b2f7-8b24902d9ee7 | ATT-1004    | rejected  | Event is full; no seat was reserved.                         | 2026-12-10 00:36:26.536454+00 | 2026-12-10 00:36:26.577871+00
+ 9d1b5c11-3eee-43aa-ad35-3d8aaf8a9d0a | ATT-1010    | rejected  | Event is full; no seat was reserved.                         | 2026-12-10 00:36:26.541176+00 | 2026-12-10 00:36:26.614429+00
+ 6790c8e6-c461-4020-a749-2031ca226e3a | ATT-1018    | rejected  | Event is full; no seat was reserved.                         | 2026-12-10 00:36:26.542647+00 | 2026-12-10 00:36:26.609616+00
+ 9755f10d-2b4d-4fc3-ba54-fcdd4e435f46 | ATT-1001    | rejected  | Event is full; no seat was reserved.                         | 2026-12-10 00:36:26.545235+00 | 2026-12-10 00:36:26.629575+00
+ 97f241ba-6fcb-4f3f-a287-b575df9eadde | ATT-1008    | rejected  | Event is full; no seat was reserved.                         | 2026-12-10 00:36:26.546409+00 | 2026-12-10 00:36:26.621519+00
+ 8c5c811f-2379-48d0-a2e8-167166620772 | ATT-1002    | rejected  | Event is full; no seat was reserved.                         | 2026-12-10 00:36:26.546846+00 | 2026-12-10 00:36:26.617966+00
+ 3393dd19-d585-4df7-a5b1-40070b480a40 | ATT-1013    | rejected  | Event is full; no seat was reserved.                         | 2026-12-10 00:36:26.547848+00 | 2026-12-10 00:36:26.625559+00
+ fb86aa49-51fa-44d1-9cda-eb9842b0756b | ATT-1011    | rejected  | Event is full; no seat was reserved.                         | 2026-12-10 00:36:26.5502+00   | 2026-12-10 00:36:26.633766+00
+ 92be4b67-bd26-4dcd-96c0-04fac401959f | ATT-1009    | rejected  | Attendee already has a confirmed reservation for this event. | 2026-12-10 00:36:27.726488+00 | 2026-12-10 00:36:27.731257+00
+ d0592a19-6a96-4728-9845-7155ab1dcb5a | ATT-1001    | confirmed | Reservation confirmed.                                       | 2026-12-10 00:38:07.974018+00 | 2026-12-10 00:38:07.979109+00
+ 6849098e-e9f4-4fc7-9a46-96a6b7b561ee | ATT-1002    | confirmed | Reservation confirmed.                                       | 2026-12-10 00:38:08.751432+00 | 2026-12-10 00:38:08.75681+00
+ cd7af445-69d5-4a2b-9912-54f425e18a0b | ATT-1003    | confirmed | Reservation confirmed.                                       | 2026-12-10 00:38:09.211845+00 | 2026-12-10 00:38:09.224464+00
+(24 rows)
+
+
+
+=== Cancellation history ===
+                  id                  |            reservation_id            | attendee_id |  status  |          created_at           
+--------------------------------------+--------------------------------------+-------------+----------+-------------------------------
+ 344dae35-c74f-4bdc-8405-6d5e319c0e60 | 3064dc4f-94fe-47f5-89bd-5a52e8c40423 | ATT-1016    | canceled | 2026-12-10 00:38:06.101277+00
+ e3faffe8-5c5f-4ea3-b0fd-db4388b6eb30 | 62536e3c-0812-4ee1-90c5-28fabeee1f4d | ATT-1019    | canceled | 2026-12-10 00:38:06.983719+00
+ 4a493523-6408-44b2-8b0a-2dbac0400774 | 62536e3c-0812-4ee1-90c5-28fabeee1f4d | ATT-1019    | rejected | 2026-12-10 00:38:06.984054+00
+ 646383c8-fc8d-4825-ba0f-ac8cdaf6132b | 62536e3c-0812-4ee1-90c5-28fabeee1f4d | ATT-1019    | rejected | 2026-12-10 00:38:06.985019+00
+ 1a66bb8f-ed00-4af8-b6b2-90a8f7aa2693 | 62536e3c-0812-4ee1-90c5-28fabeee1f4d | ATT-1019    | rejected | 2026-12-10 00:38:06.985759+00
+ 078bb50d-6166-47e5-b03b-3802fa15efbb | 62536e3c-0812-4ee1-90c5-28fabeee1f4d | ATT-1019    | rejected | 2026-12-10 00:38:06.986736+00
+ cb9af699-75a4-49a9-a0a2-ee3195199848 | 4aa2e4e5-3e76-4751-92da-6ff90d727997 | ATT-1002    | canceled | 2026-12-10 00:38:09.211804+00
+ 8e7f78da-e18f-4c83-890a-af7dd41bb269 | 4aa2e4e5-3e76-4751-92da-6ff90d727997 | ATT-1002    | rejected | 2026-12-10 00:38:10.070382+00
+ 8eee3ca7-b60d-4f88-ba73-0eb4f3009858 | 601772d8-fc56-4b9d-8549-1c4d869c2715 | ATT-1001    | canceled | 2026-12-10 00:38:10.539558+00
+ f5e6e5f4-c4e5-4867-9403-280865c5e88d | 601772d8-fc56-4b9d-8549-1c4d869c2715 | ATT-1001    | rejected | 2026-12-10 00:38:19.949751+00
+(10 rows)
+
+
+
+=== Current capacity verification ===
+ event_id | capacity | confirmed | available 
+----------+----------+-----------+-----------
+ EVT-HEAT |       30 |         4 |        26
+(1 row)
+
+
+
+=== Redis consumer group state ===
+name
+reservation_processors
+consumers
+1
+pending
+0
+last-delivered-id
+1796863099950-0
+entries-read
+50
+lag
+0
+
+
+=== Redis pending messages ===
+0
+
+
+
+
+
+=== Processor logs ===
+processor-1  | 2026-12-10 00:32:14,945 INFO worker_started name=reservation-worker-1 stream=reservation_requests group=reservation_processors
+processor-1  | 2026-12-10 00:36:26,546 INFO request_id=f9b60e16-669c-48ec-a098-d0437942f2ea final_status=confirmed
+processor-1  | 2026-12-10 00:36:26,547 INFO message_id=1796862986527-0 request_id=f9b60e16-669c-48ec-a098-d0437942f2ea acknowledged
+processor-1  | 2026-12-10 00:36:26,557 INFO request_id=c037de2f-e578-47d2-bff5-0c42db9447e1 final_status=confirmed
+processor-1  | 2026-12-10 00:36:26,557 INFO message_id=1796862986533-0 request_id=c037de2f-e578-47d2-bff5-0c42db9447e1 acknowledged
+processor-1  | 2026-12-10 00:36:26,563 INFO request_id=918296f5-2933-4184-b7ed-068362eafc82 final_status=confirmed
+processor-1  | 2026-12-10 00:36:26,563 INFO message_id=1796862986538-0 request_id=918296f5-2933-4184-b7ed-068362eafc82 acknowledged
+processor-1  | 2026-12-10 00:36:26,567 INFO request_id=60726f9f-e674-427e-a65b-7ee9653f9f55 final_status=confirmed
+processor-1  | 2026-12-10 00:36:26,567 INFO message_id=1796862986543-0 request_id=60726f9f-e674-427e-a65b-7ee9653f9f55 acknowledged
+processor-1  | 2026-12-10 00:36:26,571 INFO request_id=7853a69c-e834-4bc1-89e7-c6052659a5ae final_status=confirmed
+processor-1  | 2026-12-10 00:36:26,571 INFO message_id=1796862986543-1 request_id=7853a69c-e834-4bc1-89e7-c6052659a5ae acknowledged
+processor-1  | 2026-12-10 00:36:26,575 INFO request_id=6e4c8159-a56c-4ffb-8c95-2207a450fc2e final_status=rejected
+processor-1  | 2026-12-10 00:36:26,575 INFO message_id=1796862986544-0 request_id=6e4c8159-a56c-4ffb-8c95-2207a450fc2e acknowledged
+processor-1  | 2026-12-10 00:36:26,578 INFO request_id=06ed3946-3d22-4f64-b2f7-8b24902d9ee7 final_status=rejected
+processor-1  | 2026-12-10 00:36:26,578 INFO message_id=1796862986545-0 request_id=06ed3946-3d22-4f64-b2f7-8b24902d9ee7 acknowledged
+processor-1  | 2026-12-10 00:36:26,582 INFO request_id=0c8e6a3d-8745-4651-be6c-f7651b39ae0a final_status=rejected
+processor-1  | 2026-12-10 00:36:26,582 INFO message_id=1796862986547-0 request_id=0c8e6a3d-8745-4651-be6c-f7651b39ae0a acknowledged
+processor-1  | 2026-12-10 00:36:26,585 INFO request_id=8d35d6b8-c629-41e1-a3cd-90fd903ad227 final_status=rejected
+processor-1  | 2026-12-10 00:36:26,585 INFO message_id=1796862986549-0 request_id=8d35d6b8-c629-41e1-a3cd-90fd903ad227 acknowledged
+processor-1  | 2026-12-10 00:36:26,589 INFO request_id=d3ee128e-2154-4de0-b9ce-bd7cb9b8e417 final_status=rejected
+processor-1  | 2026-12-10 00:36:26,589 INFO message_id=1796862986549-1 request_id=d3ee128e-2154-4de0-b9ce-bd7cb9b8e417 acknowledged
+processor-1  | 2026-12-10 00:36:26,592 INFO request_id=6f524b3d-9f70-4c74-be4e-40df139f9b30 final_status=rejected
+processor-1  | 2026-12-10 00:36:26,593 INFO message_id=1796862986550-0 request_id=6f524b3d-9f70-4c74-be4e-40df139f9b30 acknowledged
+processor-1  | 2026-12-10 00:36:26,600 INFO request_id=5c399920-8cfa-4880-9854-28c4bb47f0c2 final_status=rejected
+processor-1  | 2026-12-10 00:36:26,600 INFO message_id=1796862986550-1 request_id=5c399920-8cfa-4880-9854-28c4bb47f0c2 acknowledged
+processor-1  | 2026-12-10 00:36:26,603 INFO request_id=52666db4-6566-4124-a1f2-321661b19333 final_status=rejected
+processor-1  | 2026-12-10 00:36:26,603 INFO message_id=1796862986551-0 request_id=52666db4-6566-4124-a1f2-321661b19333 acknowledged
+processor-1  | 2026-12-10 00:36:26,611 INFO request_id=6790c8e6-c461-4020-a749-2031ca226e3a final_status=rejected
+processor-1  | 2026-12-10 00:36:26,611 INFO message_id=1796862986552-0 request_id=6790c8e6-c461-4020-a749-2031ca226e3a acknowledged
+processor-1  | 2026-12-10 00:36:26,615 INFO request_id=9d1b5c11-3eee-43aa-ad35-3d8aaf8a9d0a final_status=rejected
+processor-1  | 2026-12-10 00:36:26,615 INFO message_id=1796862986553-0 request_id=9d1b5c11-3eee-43aa-ad35-3d8aaf8a9d0a acknowledged
+processor-1  | 2026-12-10 00:36:26,618 INFO request_id=8c5c811f-2379-48d0-a2e8-167166620772 final_status=rejected
+processor-1  | 2026-12-10 00:36:26,618 INFO message_id=1796862986554-0 request_id=8c5c811f-2379-48d0-a2e8-167166620772 acknowledged
+processor-1  | 2026-12-10 00:36:26,622 INFO request_id=97f241ba-6fcb-4f3f-a287-b575df9eadde final_status=rejected
+processor-1  | 2026-12-10 00:36:26,622 INFO message_id=1796862986554-1 request_id=97f241ba-6fcb-4f3f-a287-b575df9eadde acknowledged
+processor-1  | 2026-12-10 00:36:26,626 INFO request_id=3393dd19-d585-4df7-a5b1-40070b480a40 final_status=rejected
+processor-1  | 2026-12-10 00:36:26,626 INFO message_id=1796862986554-2 request_id=3393dd19-d585-4df7-a5b1-40070b480a40 acknowledged
+processor-1  | 2026-12-10 00:36:26,630 INFO request_id=9755f10d-2b4d-4fc3-ba54-fcdd4e435f46 final_status=rejected
+processor-1  | 2026-12-10 00:36:26,630 INFO message_id=1796862986554-3 request_id=9755f10d-2b4d-4fc3-ba54-fcdd4e435f46 acknowledged
+processor-1  | 2026-12-10 00:36:26,634 INFO request_id=fb86aa49-51fa-44d1-9cda-eb9842b0756b final_status=rejected
+processor-1  | 2026-12-10 00:36:26,634 INFO message_id=1796862986556-0 request_id=fb86aa49-51fa-44d1-9cda-eb9842b0756b acknowledged
+processor-1  | 2026-12-10 00:36:27,732 INFO request_id=92be4b67-bd26-4dcd-96c0-04fac401959f final_status=rejected
+processor-1  | 2026-12-10 00:36:27,732 INFO message_id=1796862987727-0 request_id=92be4b67-bd26-4dcd-96c0-04fac401959f acknowledged
+processor-1  | 2026-12-10 00:36:57,279 INFO worker_started name=reservation-worker-1 stream=reservation_requests group=reservation_processors
+processor-1  | 2026-12-10 00:36:57,294 INFO request_id=f046796d-fe43-40d8-a0d5-6b491520dce3 final_status=confirmed
+processor-1  | 2026-12-10 00:36:57,295 INFO message_id=1796863014784-0 request_id=f046796d-fe43-40d8-a0d5-6b491520dce3 acknowledged
+processor-1  | 2026-12-10 00:36:57,933 INFO request_id=f046796d-fe43-40d8-a0d5-6b491520dce3 already terminal status=confirmed
+processor-1  | 2026-12-10 00:36:57,934 INFO message_id=1796863017928-0 request_id=f046796d-fe43-40d8-a0d5-6b491520dce3 acknowledged
+processor-1  | 2026-12-10 00:37:56,112 ERROR message_id=1796863076103-0 request_id=c3fa4407-cbde-47c2-9756-7e979736721c processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 75, in main
+processor-1  |     else: process(request_id)
+processor-1  |           ^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 47, in process
+processor-1  |     conn.execute("UPDATE reservation_requests SET status=%s,result_message=%s,processed_at=NOW() WHERE request_id=%s", (result, message, request_id))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T04 controlled transaction failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+processor-1  | 2026-12-10 00:37:57,132 ERROR message_id=1796863076103-0 request_id=c3fa4407-cbde-47c2-9756-7e979736721c processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 75, in main
+processor-1  |     else: process(request_id)
+processor-1  |           ^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 47, in process
+processor-1  |     conn.execute("UPDATE reservation_requests SET status=%s,result_message=%s,processed_at=NOW() WHERE request_id=%s", (result, message, request_id))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T04 controlled transaction failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+processor-1  | 2026-12-10 00:37:58,159 ERROR message_id=1796863076103-0 request_id=c3fa4407-cbde-47c2-9756-7e979736721c processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 75, in main
+processor-1  |     else: process(request_id)
+processor-1  |           ^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 47, in process
+processor-1  |     conn.execute("UPDATE reservation_requests SET status=%s,result_message=%s,processed_at=NOW() WHERE request_id=%s", (result, message, request_id))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T04 controlled transaction failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+processor-1  | 2026-12-10 00:37:59,182 ERROR message_id=1796863076103-0 request_id=c3fa4407-cbde-47c2-9756-7e979736721c processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 75, in main
+processor-1  |     else: process(request_id)
+processor-1  |           ^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 47, in process
+processor-1  |     conn.execute("UPDATE reservation_requests SET status=%s,result_message=%s,processed_at=NOW() WHERE request_id=%s", (result, message, request_id))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T04 controlled transaction failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+processor-1  | 2026-12-10 00:38:00,213 ERROR message_id=1796863076103-0 request_id=c3fa4407-cbde-47c2-9756-7e979736721c processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 75, in main
+processor-1  |     else: process(request_id)
+processor-1  |           ^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 47, in process
+processor-1  |     conn.execute("UPDATE reservation_requests SET status=%s,result_message=%s,processed_at=NOW() WHERE request_id=%s", (result, message, request_id))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T04 controlled transaction failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+processor-1  | 2026-12-10 00:38:01,242 ERROR message_id=1796863076103-0 request_id=c3fa4407-cbde-47c2-9756-7e979736721c processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 75, in main
+processor-1  |     else: process(request_id)
+processor-1  |           ^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 47, in process
+processor-1  |     conn.execute("UPDATE reservation_requests SET status=%s,result_message=%s,processed_at=NOW() WHERE request_id=%s", (result, message, request_id))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T04 controlled transaction failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+processor-1  | 2026-12-10 00:38:02,265 ERROR message_id=1796863076103-0 request_id=c3fa4407-cbde-47c2-9756-7e979736721c processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 75, in main
+processor-1  |     else: process(request_id)
+processor-1  |           ^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 47, in process
+processor-1  |     conn.execute("UPDATE reservation_requests SET status=%s,result_message=%s,processed_at=NOW() WHERE request_id=%s", (result, message, request_id))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T04 controlled transaction failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+processor-1  | 2026-12-10 00:38:03,292 ERROR message_id=1796863076103-0 request_id=c3fa4407-cbde-47c2-9756-7e979736721c processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 75, in main
+processor-1  |     else: process(request_id)
+processor-1  |           ^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 47, in process
+processor-1  |     conn.execute("UPDATE reservation_requests SET status=%s,result_message=%s,processed_at=NOW() WHERE request_id=%s", (result, message, request_id))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T04 controlled transaction failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+processor-1  | 2026-12-10 00:38:04,305 ERROR message_id=1796863076103-0 request_id=c3fa4407-cbde-47c2-9756-7e979736721c processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 75, in main
+processor-1  |     else: process(request_id)
+processor-1  |           ^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 47, in process
+processor-1  |     conn.execute("UPDATE reservation_requests SET status=%s,result_message=%s,processed_at=NOW() WHERE request_id=%s", (result, message, request_id))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T04 controlled transaction failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_reservation() line 5 at RAISE
+processor-1  | 2026-12-10 00:38:05,331 INFO request_id=c3fa4407-cbde-47c2-9756-7e979736721c final_status=confirmed
+processor-1  | 2026-12-10 00:38:05,332 INFO message_id=1796863076103-0 request_id=c3fa4407-cbde-47c2-9756-7e979736721c acknowledged
+processor-1  | 2026-12-10 00:38:06,108 INFO message_id=1796863086102-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:06,991 INFO message_id=1796863086985-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:06,999 INFO message_id=1796863086986-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:07,004 INFO message_id=1796863086988-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:07,008 INFO message_id=1796863086988-1 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:07,012 INFO message_id=1796863086989-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:07,016 INFO message_id=1796863086995-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:07,019 INFO message_id=1796863086995-1 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:07,023 INFO message_id=1796863086995-2 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:07,027 INFO message_id=1796863086995-3 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:07,980 INFO request_id=d0592a19-6a96-4728-9845-7155ab1dcb5a final_status=confirmed
+processor-1  | 2026-12-10 00:38:07,981 INFO message_id=1796863087975-0 request_id=d0592a19-6a96-4728-9845-7155ab1dcb5a acknowledged
+processor-1  | 2026-12-10 00:38:08,758 INFO request_id=6849098e-e9f4-4fc7-9a46-96a6b7b561ee final_status=confirmed
+processor-1  | 2026-12-10 00:38:08,758 INFO message_id=1796863088753-0 request_id=6849098e-e9f4-4fc7-9a46-96a6b7b561ee acknowledged
+processor-1  | 2026-12-10 00:38:09,218 INFO message_id=1796863089212-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:09,225 INFO request_id=cd7af445-69d5-4a2b-9912-54f425e18a0b final_status=confirmed
+processor-1  | 2026-12-10 00:38:09,225 INFO message_id=1796863089213-0 request_id=cd7af445-69d5-4a2b-9912-54f425e18a0b acknowledged
+processor-1  | 2026-12-10 00:38:10,076 INFO message_id=1796863090071-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:10,544 ERROR message_id=1796863090540-0 request_id=None processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 74, in main
+processor-1  |     if "cancellation_id" in fields: cancel(fields["cancellation_id"])
+processor-1  |                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 58, in cancel
+processor-1  |     conn.execute('UPDATE cancellations SET status=%s WHERE id=%s',('canceled' if changed else 'rejected',cid))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T14 controlled cancellation failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+processor-1  | 2026-12-10 00:38:11,560 ERROR message_id=1796863090540-0 request_id=None processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 74, in main
+processor-1  |     if "cancellation_id" in fields: cancel(fields["cancellation_id"])
+processor-1  |                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 58, in cancel
+processor-1  |     conn.execute('UPDATE cancellations SET status=%s WHERE id=%s',('canceled' if changed else 'rejected',cid))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T14 controlled cancellation failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+processor-1  | 2026-12-10 00:38:12,580 ERROR message_id=1796863090540-0 request_id=None processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 74, in main
+processor-1  |     if "cancellation_id" in fields: cancel(fields["cancellation_id"])
+processor-1  |                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 58, in cancel
+processor-1  |     conn.execute('UPDATE cancellations SET status=%s WHERE id=%s',('canceled' if changed else 'rejected',cid))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T14 controlled cancellation failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+processor-1  | 2026-12-10 00:38:13,610 ERROR message_id=1796863090540-0 request_id=None processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 74, in main
+processor-1  |     if "cancellation_id" in fields: cancel(fields["cancellation_id"])
+processor-1  |                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 58, in cancel
+processor-1  |     conn.execute('UPDATE cancellations SET status=%s WHERE id=%s',('canceled' if changed else 'rejected',cid))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T14 controlled cancellation failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+processor-1  | 2026-12-10 00:38:14,630 ERROR message_id=1796863090540-0 request_id=None processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 74, in main
+processor-1  |     if "cancellation_id" in fields: cancel(fields["cancellation_id"])
+processor-1  |                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 58, in cancel
+processor-1  |     conn.execute('UPDATE cancellations SET status=%s WHERE id=%s',('canceled' if changed else 'rejected',cid))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T14 controlled cancellation failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+processor-1  | 2026-12-10 00:38:15,658 ERROR message_id=1796863090540-0 request_id=None processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 74, in main
+processor-1  |     if "cancellation_id" in fields: cancel(fields["cancellation_id"])
+processor-1  |                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 58, in cancel
+processor-1  |     conn.execute('UPDATE cancellations SET status=%s WHERE id=%s',('canceled' if changed else 'rejected',cid))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T14 controlled cancellation failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+processor-1  | 2026-12-10 00:38:16,670 ERROR message_id=1796863090540-0 request_id=None processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 74, in main
+processor-1  |     if "cancellation_id" in fields: cancel(fields["cancellation_id"])
+processor-1  |                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 58, in cancel
+processor-1  |     conn.execute('UPDATE cancellations SET status=%s WHERE id=%s',('canceled' if changed else 'rejected',cid))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T14 controlled cancellation failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+processor-1  | 2026-12-10 00:38:17,700 ERROR message_id=1796863090540-0 request_id=None processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 74, in main
+processor-1  |     if "cancellation_id" in fields: cancel(fields["cancellation_id"])
+processor-1  |                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 58, in cancel
+processor-1  |     conn.execute('UPDATE cancellations SET status=%s WHERE id=%s',('canceled' if changed else 'rejected',cid))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T14 controlled cancellation failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+processor-1  | 2026-12-10 00:38:18,713 ERROR message_id=1796863090540-0 request_id=None processing_failed; left pending
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 74, in main
+processor-1  |     if "cancellation_id" in fields: cancel(fields["cancellation_id"])
+processor-1  |                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/app/app/worker.py", line 58, in cancel
+processor-1  |     conn.execute('UPDATE cancellations SET status=%s WHERE id=%s',('canceled' if changed else 'rejected',cid))
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 257, in execute
+processor-1  |     raise ex.with_traceback(None)
+processor-1  | psycopg.errors.RaiseException: T14 controlled cancellation failure
+processor-1  | CONTEXT:  PL/pgSQL function m2_fail_cancel() line 4 at RAISE
+processor-1  | 2026-12-10 00:38:19,736 INFO message_id=1796863090540-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,744 INFO message_id=1796863091552-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,749 INFO message_id=1796863092572-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,755 INFO message_id=1796863093597-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,760 INFO message_id=1796863094621-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,765 INFO message_id=1796863095645-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,771 INFO message_id=1796863096664-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,776 INFO message_id=1796863097687-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,780 INFO message_id=1796863098706-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,784 INFO message_id=1796863099725-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:38:19,955 INFO message_id=1796863099950-0 request_id=None acknowledged
+processor-1  | 2026-12-10 00:42:38,744 INFO worker_started name=reservation-worker-1 stream=reservation_requests group=reservation_processors
+processor-1  | 2026-12-10 00:42:52,193 ERROR worker_loop_error
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 69, in main
+processor-1  |     batches = [(STREAM_KEY, claimed)] if claimed else redis_client.xreadgroup(CONSUMER_GROUP, worker_name, {STREAM_KEY: ">"}, count=10, block=5000)
+processor-1  |                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/commands/core.py", line 3996, in xreadgroup
+processor-1  |     return self.execute_command("XREADGROUP", *pieces)
+processor-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/client.py", line 623, in execute_command
+processor-1  |     return self._execute_command(*args, **options)
+processor-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/client.py", line 634, in _execute_command
+processor-1  |     return conn.retry.call_with_retry(
+processor-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/retry.py", line 92, in call_with_retry
+processor-1  |     raise error
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/retry.py", line 87, in call_with_retry
+processor-1  |     return do()
+processor-1  |            ^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/client.py", line 635, in <lambda>
+processor-1  |     lambda: self._send_command_parse_response(
+processor-1  |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/client.py", line 606, in _send_command_parse_response
+processor-1  |     return self.parse_response(conn, command_name, **options)
+processor-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/client.py", line 653, in parse_response
+processor-1  |     response = connection.read_response()
+processor-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/connection.py", line 644, in read_response
+processor-1  |     response = self._parser.read_response(disable_decoding=disable_decoding)
+processor-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/_parsers/resp2.py", line 15, in read_response
+processor-1  |     result = self._read_response(disable_decoding=disable_decoding)
+processor-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/_parsers/resp2.py", line 25, in _read_response
+processor-1  |     raw = self._buffer.readline()
+processor-1  |           ^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/_parsers/socket.py", line 115, in readline
+processor-1  |     self._read_from_socket()
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/_parsers/socket.py", line 68, in _read_from_socket
+processor-1  |     raise ConnectionError(SERVER_CLOSED_CONNECTION_ERROR)
+processor-1  | redis.exceptions.ConnectionError: Connection closed by server.
+processor-1  | 2026-12-10 00:43:41,012 ERROR worker_loop_error
+processor-1  | Traceback (most recent call last):
+processor-1  |   File "/app/app/worker.py", line 69, in main
+processor-1  |     batches = [(STREAM_KEY, claimed)] if claimed else redis_client.xreadgroup(CONSUMER_GROUP, worker_name, {STREAM_KEY: ">"}, count=10, block=5000)
+processor-1  |                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/commands/core.py", line 3996, in xreadgroup
+processor-1  |     return self.execute_command("XREADGROUP", *pieces)
+processor-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/client.py", line 623, in execute_command
+processor-1  |     return self._execute_command(*args, **options)
+processor-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/client.py", line 634, in _execute_command
+processor-1  |     return conn.retry.call_with_retry(
+processor-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/retry.py", line 92, in call_with_retry
+processor-1  |     raise error
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/retry.py", line 87, in call_with_retry
+processor-1  |     return do()
+processor-1  |            ^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/client.py", line 635, in <lambda>
+processor-1  |     lambda: self._send_command_parse_response(
+processor-1  |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/client.py", line 606, in _send_command_parse_response
+processor-1  |     return self.parse_response(conn, command_name, **options)
+processor-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/client.py", line 653, in parse_response
+processor-1  |     response = connection.read_response()
+processor-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/connection.py", line 644, in read_response
+processor-1  |     response = self._parser.read_response(disable_decoding=disable_decoding)
+processor-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/_parsers/resp2.py", line 15, in read_response
+processor-1  |     result = self._read_response(disable_decoding=disable_decoding)
+processor-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/_parsers/resp2.py", line 25, in _read_response
+processor-1  |     raw = self._buffer.readline()
+processor-1  |           ^^^^^^^^^^^^^^^^^^^^^^^
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/_parsers/socket.py", line 115, in readline
+processor-1  |     self._read_from_socket()
+processor-1  |   File "/usr/local/lib/python3.12/site-packages/redis/_parsers/socket.py", line 68, in _read_from_socket
+processor-1  |     raise ConnectionError(SERVER_CLOSED_CONNECTION_ERROR)
+processor-1  | redis.exceptions.ConnectionError: Connection closed by server.
+
+
+=== API logs ===
+api-1  | INFO:     Started server process [1]
+api-1  | INFO:     Waiting for application startup.
+api-1  | INFO:     Application startup complete.
+api-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+api-1  | INFO:     172.21.0.1:62254 - "GET /health HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:62270 - "GET /api/events HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:55854 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55950 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55886 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55872 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55810 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55796 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55902 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55964 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55918 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55824 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55828 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55864 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55844 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55898 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55982 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55888 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55924 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55972 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55814 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55934 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55996 - "GET /api/reservations/9755f10d-2b4d-4fc3-ba54-fcdd4e435f46 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56000 - "GET /api/reservations/9755f10d-2b4d-4fc3-ba54-fcdd4e435f46 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56006 - "GET /api/reservations/8c5c811f-2379-48d0-a2e8-167166620772 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56008 - "GET /api/reservations/6e4c8159-a56c-4ffb-8c95-2207a450fc2e HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56018 - "GET /api/reservations/06ed3946-3d22-4f64-b2f7-8b24902d9ee7 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56030 - "GET /api/reservations/52666db4-6566-4124-a1f2-321661b19333 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56036 - "GET /api/reservations/6f524b3d-9f70-4c74-be4e-40df139f9b30 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56040 - "GET /api/reservations/5c399920-8cfa-4880-9854-28c4bb47f0c2 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56050 - "GET /api/reservations/97f241ba-6fcb-4f3f-a287-b575df9eadde HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56058 - "GET /api/reservations/60726f9f-e674-427e-a65b-7ee9653f9f55 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56068 - "GET /api/reservations/9d1b5c11-3eee-43aa-ad35-3d8aaf8a9d0a HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56070 - "GET /api/reservations/fb86aa49-51fa-44d1-9cda-eb9842b0756b HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56076 - "GET /api/reservations/0c8e6a3d-8745-4651-be6c-f7651b39ae0a HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56080 - "GET /api/reservations/3393dd19-d585-4df7-a5b1-40070b480a40 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56088 - "GET /api/reservations/f9b60e16-669c-48ec-a098-d0437942f2ea HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56096 - "GET /api/reservations/8d35d6b8-c629-41e1-a3cd-90fd903ad227 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56098 - "GET /api/reservations/c037de2f-e578-47d2-bff5-0c42db9447e1 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56102 - "GET /api/reservations/918296f5-2933-4184-b7ed-068362eafc82 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56112 - "GET /api/reservations/6790c8e6-c461-4020-a749-2031ca226e3a HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56128 - "GET /api/reservations/7853a69c-e834-4bc1-89e7-c6052659a5ae HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56144 - "GET /api/reservations/d3ee128e-2154-4de0-b9ce-bd7cb9b8e417 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56150 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:56154 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:56170 - "GET /api/reservations/92be4b67-bd26-4dcd-96c0-04fac401959f HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:58102 - "POST /api/reservations HTTP/1.1" 404 Not Found
+api-1  | INFO:     172.21.0.1:58104 - "POST /api/reservations HTTP/1.1" 404 Not Found
+api-1  | INFO:     172.21.0.1:58108 - "POST /api/reservations HTTP/1.1" 422 Unprocessable Entity
+api-1  | INFO:     172.21.0.1:58120 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:58136 - "GET /api/reservations/f046796d-fe43-40d8-a0d5-6b491520dce3 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:58146 - "GET /api/reservations/f046796d-fe43-40d8-a0d5-6b491520dce3 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:59958 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:64520 - "GET /api/reservations/c3fa4407-cbde-47c2-9756-7e979736721c HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64528 - "GET /api/reservations/c3fa4407-cbde-47c2-9756-7e979736721c HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64532 - "GET /api/reservations/c3fa4407-cbde-47c2-9756-7e979736721c HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64538 - "GET /api/reservations/c3fa4407-cbde-47c2-9756-7e979736721c HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64544 - "POST /api/cancellations/3064dc4f-94fe-47f5-89bd-5a52e8c40423 HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:64558 - "GET /api/cancellations/344dae35-c74f-4bdc-8405-6d5e319c0e60 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64568 - "GET /api/cancellations/344dae35-c74f-4bdc-8405-6d5e319c0e60 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64608 - "POST /api/cancellations/62536e3c-0812-4ee1-90c5-28fabeee1f4d HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:64578 - "POST /api/cancellations/62536e3c-0812-4ee1-90c5-28fabeee1f4d HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:64580 - "POST /api/cancellations/62536e3c-0812-4ee1-90c5-28fabeee1f4d HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:64610 - "POST /api/cancellations/62536e3c-0812-4ee1-90c5-28fabeee1f4d HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:64612 - "POST /api/cancellations/62536e3c-0812-4ee1-90c5-28fabeee1f4d HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:64634 - "GET /api/cancellations/646383c8-fc8d-4825-ba0f-ac8cdaf6132b HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64638 - "GET /api/cancellations/646383c8-fc8d-4825-ba0f-ac8cdaf6132b HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64642 - "GET /api/cancellations/e3faffe8-5c5f-4ea3-b0fd-db4388b6eb30 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64646 - "GET /api/cancellations/078bb50d-6166-47e5-b03b-3802fa15efbb HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64650 - "GET /api/cancellations/4a493523-6408-44b2-8b0a-2dbac0400774 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64654 - "GET /api/cancellations/1a66bb8f-ed00-4af8-b6b2-90a8f7aa2693 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64656 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:64670 - "GET /api/reservations/d0592a19-6a96-4728-9845-7155ab1dcb5a HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64684 - "GET /api/reservations/d0592a19-6a96-4728-9845-7155ab1dcb5a HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64698 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:64708 - "GET /api/reservations/6849098e-e9f4-4fc7-9a46-96a6b7b561ee HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64718 - "POST /api/cancellations/4aa2e4e5-3e76-4751-92da-6ff90d727997 HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:64720 - "POST /api/reservations HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:64734 - "GET /api/cancellations/cb9af699-75a4-49a9-a0a2-ee3195199848 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64748 - "GET /api/cancellations/cb9af699-75a4-49a9-a0a2-ee3195199848 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64758 - "GET /api/reservations/cd7af445-69d5-4a2b-9912-54f425e18a0b HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:64768 - "POST /api/cancellations/49b21588-4911-4a7f-ae1d-aedfe9e51ce7 HTTP/1.1" 404 Not Found
+api-1  | INFO:     172.21.0.1:64780 - "POST /api/cancellations/4aa2e4e5-3e76-4751-92da-6ff90d727997 HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:64792 - "GET /api/cancellations/8e7f78da-e18f-4c83-890a-af7dd41bb269 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:61860 - "POST /api/cancellations/601772d8-fc56-4b9d-8549-1c4d869c2715 HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:61868 - "GET /api/cancellations/8eee3ca7-b60d-4f88-ba73-0eb4f3009858 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:61872 - "GET /api/cancellations/8eee3ca7-b60d-4f88-ba73-0eb4f3009858 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:61882 - "GET /api/cancellations/8eee3ca7-b60d-4f88-ba73-0eb4f3009858 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:61894 - "GET /api/cancellations/8eee3ca7-b60d-4f88-ba73-0eb4f3009858 HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:61910 - "POST /api/cancellations/601772d8-fc56-4b9d-8549-1c4d869c2715 HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:61918 - "GET /api/cancellations/f5e6e5f4-c4e5-4867-9403-280865c5e88d HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:55664 - "GET /health HTTP/1.1" 200 OK
+api-1  | INFO:     Shutting down
+api-1  | INFO:     Waiting for application shutdown.
+api-1  | INFO:     Application shutdown complete.
+api-1  | INFO:     Finished server process [1]
+api-1  | INFO:     Started server process [1]
+api-1  | INFO:     Waiting for application startup.
+api-1  | INFO:     Application startup complete.
+api-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+api-1  | INFO:     172.21.0.1:55672 - "GET /health HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:62494 - "GET /health HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:62502 - "GET /health HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56730 - "GET /health HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:56740 - "GET /health HTTP/1.1" 503 Service Unavailable
+api-1  | INFO:     172.21.0.1:56742 - "GET /health HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:57022 - "GET /health HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:57030 - "GET /health HTTP/1.1" 200 OK
+api-1  | INFO:     172.21.0.1:63180 - "POST /api/heat/venue HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:62090 - "POST /api/heat/venue HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55798 - "POST /api/heat/venue HTTP/1.1" 202 Accepted
+api-1  | INFO:     172.21.0.1:55808 - "POST /api/heat/venue HTTP/1.1" 202 Accepted

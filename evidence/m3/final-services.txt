@@ -1,0 +1,6 @@
+NAME                                  IMAGE                                                                     COMMAND                  SERVICE        CREATED          STATUS                   PORTS
+campus-fanfest-final-api-1            sha256:923293e652e2ddea643bb62e46791d36ef0fa027ff63977e8352a18865b1fd8b   "uvicorn app.api:app…"   api            13 minutes ago   Up 3 minutes             127.0.0.1:8001->8000/tcp
+campus-fanfest-final-notification-1   sha256:3bff05be885ac1d0a4f15a68097f007297e8146834c24ef0513e760e07e1b78f   "python -m app.notif…"   notification   13 minutes ago   Up 59 seconds            
+campus-fanfest-final-postgres-1       postgres:16                                                               "docker-entrypoint.s…"   postgres       13 minutes ago   Up 3 minutes (healthy)   127.0.0.1:5434->5432/tcp
+campus-fanfest-final-processor-1      sha256:06da77b7c1c533879f60e69faa1246ab53ca245bc9e853dc22a8780d3532d974   "python -m app.worker"   processor      13 minutes ago   Up 3 minutes             
+campus-fanfest-final-redis-1          redis:7.4-alpine                                                          "docker-entrypoint.s…"   redis          13 minutes ago   Up 2 minutes (healthy)   127.0.0.1:6380->6379/tcp

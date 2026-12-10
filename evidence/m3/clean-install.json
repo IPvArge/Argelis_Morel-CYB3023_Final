@@ -1,0 +1,40 @@
+{
+  "health": {
+    "status": "ok",
+    "api": "up",
+    "redis": "up",
+    "postgres": "up"
+  },
+  "events": [
+    {
+      "event_id": "EVT-49ERS",
+      "event_name": "San Francisco 49ers Fan Watch Party",
+      "campus": "North Campus",
+      "venue": "North Campus Student Center",
+      "capacity": 49,
+      "confirmed": 0,
+      "available": 49
+    },
+    {
+      "event_id": "EVT-HEAT",
+      "event_name": "Miami Heat Fan Watch Party",
+      "campus": "South Campus",
+      "venue": "South Campus Recreation Hall",
+      "capacity": 30,
+      "confirmed": 0,
+      "available": 30
+    },
+    {
+      "event_id": "EVT-WWE",
+      "event_name": "WWE History Night: Ric Flair Career Discussion",
+      "campus": "North Campus",
+      "venue": "North Campus Lecture Hall",
+      "capacity": 16,
+      "confirmed": 0,
+      "available": 16
+    }
+  ],
+  "attendees": "24",
+  "services": "NAME                                       IMAGE                                    COMMAND                  SERVICE        CREATED          STATUS                   PORTS\ncampus-fanfest-clean-test-api-1            campus-fanfest-clean-test-api            \"uvicorn app.api:app\u2026\"   api            9 seconds ago    Up Less than a second    127.0.0.1:8002->8000/tcp\ncampus-fanfest-clean-test-notification-1   campus-fanfest-clean-test-notification   \"python -m app.notif\u2026\"   notification   9 seconds ago    Up Less than a second    \ncampus-fanfest-clean-test-postgres-1       postgres:16                              \"docker-entrypoint.s\u2026\"   postgres       10 seconds ago   Up 6 seconds (healthy)   127.0.0.1:5435->5432/tcp\ncampus-fanfest-clean-test-processor-1      campus-fanfest-clean-test-processor      \"python -m app.worker\"   processor      9 seconds ago    Up Less than a second    \ncampus-fanfest-clean-test-redis-1          redis:7.4-alpine                         \"docker-entrypoint.s\u2026\"   redis          10 seconds ago   Up 6 seconds (healthy)   127.0.0.1:6381->6379/tcp\n",
+  "result": "PASS"
+}

@@ -1,0 +1,2 @@
+# Defense preparation
+Practice independently: trace a real T01 request from API through Redis to worker and SQL. Explain event row lock, idempotency key, unique active reservation constraint, rollback and commit-before-ack. Show five-seat test, cancellation, notification pending and recovery. Explain index plan and campus views. Explain Redis replication vs persistence vs backup, single-host limitation and durable outbox improvement. Predict instructor variation before running. Do not use AI during defense.

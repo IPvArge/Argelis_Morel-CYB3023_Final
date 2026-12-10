@@ -1,0 +1,5 @@
+postgres
+redis
+processor
+api
+notification

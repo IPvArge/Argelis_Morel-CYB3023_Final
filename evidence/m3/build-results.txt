@@ -1,0 +1,77 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.59kB done
+#1 DONE 0.0s
+
+#2 [api internal] load build definition from Dockerfile
+#2 transferring dockerfile: 255B done
+#2 DONE 0.0s
+
+#3 [api internal] load metadata for docker.io/library/python:3.12-slim
+#3 DONE 2.1s
+
+#4 [api internal] load .dockerignore
+#4 transferring context: 97B done
+#4 DONE 0.0s
+
+#5 [processor internal] load build context
+#5 transferring context: 23.38kB done
+#5 DONE 0.0s
+
+#6 [notification 1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#6 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 done
+#6 DONE 0.0s
+
+#7 [processor 3/6] COPY requirements.txt .
+#7 CACHED
+
+#8 [processor 2/6] WORKDIR /app
+#8 CACHED
+
+#9 [notification 4/6] RUN pip install --no-cache-dir -r requirements.txt
+#9 CACHED
+
+#10 [notification 5/6] COPY app ./app
+#10 DONE 0.0s
+
+#11 [notification 6/6] COPY static ./static
+#11 DONE 0.0s
+
+#12 [notification] exporting to image
+#12 exporting layers 0.0s done
+#12 exporting manifest sha256:21d3544ffdfd11b3165599baa2ba1e4473e4196a26cd7659837264815ee0d9b2 done
+#12 exporting config sha256:5e1c43555ca56a336ee6e390aec5df308c762ded852b021127e230b7bebf5cd8 done
+#12 exporting attestation manifest sha256:3528ff9514065878a7f97f7995a87ab60459d1c9ae7ca93ad547269ad98ad85f done
+#12 exporting manifest list sha256:530f509ef4bbd37eec1f63088d24483e81f5e863947c4c3257514fc46a9198bc done
+#12 naming to docker.io/library/campus-fanfest-final-notification:latest
+#12 naming to docker.io/library/campus-fanfest-final-notification:latest done
+#12 unpacking to docker.io/library/campus-fanfest-final-notification:latest 0.0s done
+#12 DONE 0.1s
+
+#13 [processor] exporting to image
+#13 exporting layers 0.0s done
+#13 exporting manifest sha256:2e528e577a162e697a57369256f18339754e2ad0980210b7d290ab5b9427ff02 done
+#13 exporting config sha256:fa7ab36a0b187644c5846d7cd274c117d07427482011165a3c4ce0187b334ad5 done
+#13 exporting attestation manifest sha256:d89eb8840ef13f0a0a40272d958c2854c3d69a543b689837bbba39be6cd6f706 done
+#13 exporting manifest list sha256:0d7ea840912231374b1046f8c33fd01ea11ab9866bb7b4299ece7d43728c59b5 done
+#13 naming to docker.io/library/campus-fanfest-final-processor:latest done
+#13 unpacking to docker.io/library/campus-fanfest-final-processor:latest 0.0s done
+#13 DONE 0.1s
+
+#14 [api] exporting to image
+#14 exporting layers 0.0s done
+#14 exporting manifest sha256:b3b91fbfcf2bd366875c5680970b2b830f218faec3b2ca07797d10fad69255d0 done
+#14 exporting config sha256:ba8d2ddb8501edf414a1a31291c0f7233b05c6109c469ad69cf1f54f7d7f98ac done
+#14 exporting attestation manifest sha256:6dc923734d3e6b9bff1806b6abb867991897de58ad127b52057a75dea7532188 done
+#14 exporting manifest list sha256:01ae1e1a6ea265ba122f7e0aa2cf52c6b59b3cfc6453aca71099d71f99d489eb done
+#14 naming to docker.io/library/campus-fanfest-final-api:latest done
+#14 unpacking to docker.io/library/campus-fanfest-final-api:latest 0.0s done
+#14 DONE 0.1s
+
+#15 [notification] resolving provenance for metadata file
+#15 DONE 0.0s
+
+#16 [api] resolving provenance for metadata file
+#16 DONE 0.1s
+
+#17 [processor] resolving provenance for metadata file
+#17 DONE 0.1s

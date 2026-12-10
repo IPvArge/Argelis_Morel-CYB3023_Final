@@ -1,0 +1,20 @@
+{
+  "service": "api",
+  "prediction": "Service restarts without losing reservation records",
+  "initial_health": {
+    "status": "ok",
+    "api": "up",
+    "redis": "up",
+    "postgres": "up"
+  },
+  "before": "3064dc4f-94fe-47f5-89bd-5a52e8c40423|EVT-HEAT|ATT-1016|canceled\n3bc6b97f-7d6d-496f-93f1-396646df445f|EVT-49ERS|ATT-1023|confirmed\n4aa2e4e5-3e76-4751-92da-6ff90d727997|EVT-HEAT|ATT-1002|canceled\n601772d8-fc56-4b9d-8549-1c4d869c2715|EVT-HEAT|ATT-1001|canceled\n62536e3c-0812-4ee1-90c5-28fabeee1f4d|EVT-HEAT|ATT-1019|canceled\n6261fcbe-fa6a-4818-9914-8668ff47927b|EVT-WWE|ATT-1024|confirmed\n708bf60a-fd1f-4a99-af1b-a6757298c8a4|EVT-HEAT|ATT-1014|confirmed\n81629c10-2ec0-4db9-97dc-31f69dec252b|EVT-HEAT|ATT-1009|confirmed\n838b1f65-58bc-4d8d-afc0-ddc467089b7d|EVT-HEAT|ATT-1003|confirmed\nfa72b690-372d-4514-a9f8-f7d728e58907|EVT-HEAT|ATT-1017|confirmed",
+  "recovered_health": {
+    "status": "ok",
+    "api": "up",
+    "redis": "up",
+    "postgres": "up"
+  },
+  "after": "3064dc4f-94fe-47f5-89bd-5a52e8c40423|EVT-HEAT|ATT-1016|canceled\n3bc6b97f-7d6d-496f-93f1-396646df445f|EVT-49ERS|ATT-1023|confirmed\n4aa2e4e5-3e76-4751-92da-6ff90d727997|EVT-HEAT|ATT-1002|canceled\n601772d8-fc56-4b9d-8549-1c4d869c2715|EVT-HEAT|ATT-1001|canceled\n62536e3c-0812-4ee1-90c5-28fabeee1f4d|EVT-HEAT|ATT-1019|canceled\n6261fcbe-fa6a-4818-9914-8668ff47927b|EVT-WWE|ATT-1024|confirmed\n708bf60a-fd1f-4a99-af1b-a6757298c8a4|EVT-HEAT|ATT-1014|confirmed\n81629c10-2ec0-4db9-97dc-31f69dec252b|EVT-HEAT|ATT-1009|confirmed\n838b1f65-58bc-4d8d-afc0-ddc467089b7d|EVT-HEAT|ATT-1003|confirmed\nfa72b690-372d-4514-a9f8-f7d728e58907|EVT-HEAT|ATT-1017|confirmed",
+  "services": "NAME                                  IMAGE                               COMMAND                  SERVICE        CREATED          STATUS                    PORTS\ncampus-fanfest-final-api-1            campus-fanfest-final-api            \"uvicorn app.api:app\u2026\"   api            10 minutes ago   Up 9 seconds              127.0.0.1:8001->8000/tcp\ncampus-fanfest-final-notification-1   campus-fanfest-final-notification   \"python -m app.notif\u2026\"   notification   10 minutes ago   Up 10 minutes             \ncampus-fanfest-final-postgres-1       postgres:16                         \"docker-entrypoint.s\u2026\"   postgres       10 minutes ago   Up 10 minutes (healthy)   127.0.0.1:5434->5432/tcp\ncampus-fanfest-final-processor-1      campus-fanfest-final-processor      \"python -m app.worker\"   processor      10 minutes ago   Up 5 minutes              \ncampus-fanfest-final-redis-1          redis:7.4-alpine                    \"docker-entrypoint.s\u2026\"   redis          10 minutes ago   Up 10 minutes (healthy)   127.0.0.1:6380->6379/tcp",
+  "result": "PASS"
+}

@@ -1,0 +1,7 @@
+ event_id  |                 venue                 | capacity 
+-----------+---------------------------------------+----------
+ EVT-49ERS | North Campus Student Center           |       49
+ EVT-WWE   | North Campus Lecture Hall             |       16
+ EVT-HEAT  | South Campus Recreation Hall - Room E |       30
+(3 rows)
+
