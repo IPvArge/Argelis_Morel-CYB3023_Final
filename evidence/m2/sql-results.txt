@@ -1,0 +1,87 @@
+=== Q01: Filtering and Join ===
+ attendee_id | display_name |                   event_name                   |  status   
+-------------+--------------+------------------------------------------------+-----------
+ ATT-1014    | Finley Ross  | Miami Heat Fan Watch Party                     | confirmed
+ ATT-1017    | Reese Perry  | Miami Heat Fan Watch Party                     | confirmed
+ ATT-1009    | Quinn Murphy | Miami Heat Fan Watch Party                     | confirmed
+ ATT-1024    | Blake Morgan | WWE History Night: Ric Flair Career Discussion | confirmed
+ ATT-1023    | Micah Turner | San Francisco 49ers Fan Watch Party            | confirmed
+ ATT-1003    | Morgan Ellis | Miami Heat Fan Watch Party                     | confirmed
+(6 rows)
+
+=== Q02: Aggregate Report ===
+ event_id  |                   event_name                   | capacity | confirmed | available 
+-----------+------------------------------------------------+----------+-----------+-----------
+ EVT-49ERS | San Francisco 49ers Fan Watch Party            |       49 |         1 |        48
+ EVT-HEAT  | Miami Heat Fan Watch Party                     |       30 |         4 |        26
+ EVT-WWE   | WWE History Night: Ric Flair Career Discussion |       16 |         1 |        15
+(3 rows)
+
+=== Campus Fragmentation ===
+CREATE VIEW
+CREATE VIEW
+=== North Campus ===
+ event_id  |                   event_name                   |    campus    |            venue            | capacity |          created_at           
+-----------+------------------------------------------------+--------------+-----------------------------+----------+-------------------------------
+ EVT-49ERS | San Francisco 49ers Fan Watch Party            | North Campus | North Campus Student Center |       49 | 2026-12-10 00:32:09.116346+00
+ EVT-WWE   | WWE History Night: Ric Flair Career Discussion | North Campus | North Campus Lecture Hall   |       16 | 2026-12-10 00:32:09.116346+00
+(2 rows)
+
+=== South Campus ===
+ event_id |         event_name         |    campus    |            venue             | capacity |          created_at           
+----------+----------------------------+--------------+------------------------------+----------+-------------------------------
+ EVT-HEAT | Miami Heat Fan Watch Party | South Campus | South Campus Recreation Hall |       30 | 2026-12-10 00:32:09.116346+00
+(1 row)
+
+=== Q03: Reconstruction ===
+ event_id  |                   event_name                   |    campus    |            venue             | capacity |          created_at           
+-----------+------------------------------------------------+--------------+------------------------------+----------+-------------------------------
+ EVT-49ERS | San Francisco 49ers Fan Watch Party            | North Campus | North Campus Student Center  |       49 | 2026-12-10 00:32:09.116346+00
+ EVT-WWE   | WWE History Night: Ric Flair Career Discussion | North Campus | North Campus Lecture Hall    |       16 | 2026-12-10 00:32:09.116346+00
+ EVT-HEAT  | Miami Heat Fan Watch Party                     | South Campus | South Campus Recreation Hall |       30 | 2026-12-10 00:32:09.116346+00
+(3 rows)
+
+=== Fragment Completeness ===
+ original_count | reconstructed_count 
+----------------+---------------------
+              3 |                   3
+(1 row)
+
+=== Fragment Overlap: Expected Zero ===
+ overlapping_events 
+--------------------
+                  0
+(1 row)
+
+=== Index Experiment: 100000 Synthetic Rows ===
+SELECT 100000
+ANALYZE
+=== Query Plan BEFORE Index ===
+                                                QUERY PLAN                                                 
+-----------------------------------------------------------------------------------------------------------
+ Seq Scan on m2_index_test  (cost=0.00..2018.00 rows=1 width=26) (actual time=1.987..3.782 rows=1 loops=1)
+   Filter: (attendee_id = 'ATT-50000'::text)
+   Rows Removed by Filter: 99999
+   Buffers: local hit=768
+ Planning:
+   Buffers: shared hit=11
+ Planning Time: 0.085 ms
+ Execution Time: 3.793 ms
+(8 rows)
+
+CREATE INDEX
+ANALYZE
+=== Query Plan AFTER Index ===
+                                                            QUERY PLAN                                                            
+----------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using m2_attendee_index on m2_index_test  (cost=0.42..8.44 rows=1 width=26) (actual time=0.016..0.016 rows=1 loops=1)
+   Index Cond: (attendee_id = 'ATT-50000'::text)
+   Buffers: local hit=1 read=3
+ Planning:
+   Buffers: shared hit=11, local read=1
+ Planning Time: 0.050 ms
+ Execution Time: 0.024 ms
+(7 rows)
+
+DROP TABLE
+=== SQL Experiments Completed ===

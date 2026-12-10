@@ -1,0 +1,17 @@
+ event_id  | capacity 
+-----------+----------
+ EVT-49ERS |       49
+ EVT-HEAT  |       30
+ EVT-WWE   |       16
+(3 rows)
+
+ existing_requests 
+-------------------
+                 0
+(1 row)
+
+ existing_reservations 
+-----------------------
+                     0
+(1 row)
+

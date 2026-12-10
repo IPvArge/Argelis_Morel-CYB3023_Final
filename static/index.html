@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Fan Fest | Reservations</title><link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header><div class="wrap"><p class="eyebrow">CAMPUS FAN FEST · RESERVATION PORTAL</p><h1>Pick your event.<br><span>Save your seat.</span></h1><p class="sub">A local distributed-systems demonstration. All attendees and events are fictional.</p></div></header>
+<main class="wrap">
+  <section class="intro"><div><p class="eyebrow">UPCOMING EXPERIENCES</p><h2>Choose your event</h2></div><button id="refresh" class="secondary">Refresh availability</button></section>
+  <div id="events" class="events"><p>Loading events…</p></div>
+  <section class="panel"><p class="eyebrow">RESERVATION LOOKUP</p><h2>Check a request</h2><div class="lookup"><input id="requestId" placeholder="Paste your request ID" aria-label="Request ID"><button id="lookup">Check status</button></div><pre id="status" class="status" aria-live="polite">Your request status will appear here.</pre></section>
+  <p class="foot">Campus Fan Fest · Educational prototype · No real tickets or payments</p>
+</main><script src="/static/app.js"></script>
+</body></html>

@@ -1,0 +1,24 @@
+{
+  "prediction": "No overselling during competing operations",
+  "reservation_id": "4aa2e4e5-3e76-4751-92da-6ff90d727997",
+  "attendee": "ATT-1003",
+  "before": 5,
+  "after": 5,
+  "cancellation": {
+    "id": "cb9af699-75a4-49a9-a0a2-ee3195199848",
+    "reservation_id": "4aa2e4e5-3e76-4751-92da-6ff90d727997",
+    "status": "canceled",
+    "created_at": "2026-12-10T00:38:09.211804+00:00"
+  },
+  "reservation": {
+    "request_id": "cd7af445-69d5-4a2b-9912-54f425e18a0b",
+    "event_id": "EVT-HEAT",
+    "attendee_id": "ATT-1003",
+    "status": "confirmed",
+    "result_message": "Reservation confirmed.",
+    "created_at": "2026-12-10T00:38:09.211845+00:00",
+    "processed_at": "2026-12-10T00:38:09.224464+00:00",
+    "reservation_id": "838b1f65-58bc-4d8d-afc0-ddc467089b7d"
+  },
+  "result": "PASS"
+}

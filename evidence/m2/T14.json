@@ -1,0 +1,27 @@
+{
+  "prediction": "Rollback followed by one successful seat return",
+  "reservation_id": "601772d8-fc56-4b9d-8549-1c4d869c2715",
+  "before": 5,
+  "during_failure": 5,
+  "pending": {
+    "id": "8eee3ca7-b60d-4f88-ba73-0eb4f3009858",
+    "reservation_id": "601772d8-fc56-4b9d-8549-1c4d869c2715",
+    "status": "pending",
+    "created_at": "2026-12-10T00:38:10.539558+00:00"
+  },
+  "recovered": {
+    "id": "8eee3ca7-b60d-4f88-ba73-0eb4f3009858",
+    "reservation_id": "601772d8-fc56-4b9d-8549-1c4d869c2715",
+    "status": "canceled",
+    "created_at": "2026-12-10T00:38:10.539558+00:00"
+  },
+  "repeated": {
+    "id": "f5e6e5f4-c4e5-4867-9403-280865c5e88d",
+    "reservation_id": "601772d8-fc56-4b9d-8549-1c4d869c2715",
+    "status": "rejected",
+    "created_at": "2026-12-10T00:38:19.949751+00:00"
+  },
+  "after": 4,
+  "failure_logged": true,
+  "result": "PASS"
+}

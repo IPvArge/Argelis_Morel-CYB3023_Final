@@ -1,0 +1,8 @@
+{
+  "prediction": "Redelivery acknowledged without another reservation",
+  "request_id": "f046796d-fe43-40d8-a0d5-6b491520dce3",
+  "message_id": "1796863017928-0",
+  "before": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         0\n EVT-HEAT  |        5 |         5\n EVT-WWE   |       16 |         1\n(3 rows)\n\n",
+  "after": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         0\n EVT-HEAT  |        5 |         5\n EVT-WWE   |       16 |         1\n(3 rows)\n\n",
+  "result": "PASS"
+}

@@ -1,0 +1,14 @@
+{
+  "prediction": "Invalid request rejected without allocating a seat",
+  "input": {
+    "event_id": "UNKNOWN",
+    "attendee_id": "ATT-1001"
+  },
+  "response": {
+    "http_status": 404,
+    "error": "{\"detail\":\"Unknown event_id\"}"
+  },
+  "before": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         0\n EVT-HEAT  |        5 |         5\n EVT-WWE   |       16 |         0\n(3 rows)\n\n",
+  "after": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         0\n EVT-HEAT  |        5 |         5\n EVT-WWE   |       16 |         0\n(3 rows)\n\n",
+  "result": "PASS"
+}

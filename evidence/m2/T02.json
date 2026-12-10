@@ -1,0 +1,22 @@
+{
+  "prediction": "Same request ID and unchanged capacity",
+  "original": {
+    "request_id": "60726f9f-e674-427e-a65b-7ee9653f9f55",
+    "event_id": "EVT-HEAT",
+    "attendee_id": "ATT-1009",
+    "status": "confirmed",
+    "result_message": "Reservation confirmed.",
+    "created_at": "2026-12-10T00:36:26.526377+00:00",
+    "processed_at": "2026-12-10T00:36:26.566420+00:00",
+    "reservation_id": "81629c10-2ec0-4db9-97dc-31f69dec252b"
+  },
+  "duplicate": {
+    "request_id": "60726f9f-e674-427e-a65b-7ee9653f9f55",
+    "status": "confirmed",
+    "message": "Reservation confirmed.",
+    "duplicate_submission": true
+  },
+  "before": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         0\n EVT-HEAT  |        5 |         5\n EVT-WWE   |       16 |         0\n(3 rows)\n\n",
+  "after": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         0\n EVT-HEAT  |        5 |         5\n EVT-WWE   |       16 |         0\n(3 rows)\n\n",
+  "result": "PASS"
+}

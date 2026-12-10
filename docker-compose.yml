@@ -1,0 +1,83 @@
+name: campus-fanfest-final
+
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: campus_fanfest
+      POSTGRES_USER: fanfest
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local_dev_only_change_me}
+    ports:
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./sql/seed.sql:/docker-entrypoint-initdb.d/02-seed.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fanfest -d campus_fanfest"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  redis:
+    image: redis:7.4-alpine
+    command: ["redis-server", "--appendonly", "yes", "--appendfsync", "everysec"]
+    ports:
+      - "127.0.0.1:6380:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  api:
+    build: .
+    command: ["uvicorn", "app.api:app", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      DATABASE_URL: postgresql://fanfest:${POSTGRES_PASSWORD:-local_dev_only_change_me}@postgres:5432/campus_fanfest
+      REDIS_URL: redis://redis:6379/0
+    ports:
+      - "127.0.0.1:8001:8000"
+    volumes:
+      - ./app:/app/app
+      - ./static:/app/static
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  processor:
+    build: .
+    command: ["python", "-m", "app.worker"]
+    environment:
+      DATABASE_URL: postgresql://fanfest:${POSTGRES_PASSWORD:-local_dev_only_change_me}@postgres:5432/campus_fanfest
+      REDIS_URL: redis://redis:6379/0
+      WORKER_NAME: reservation-worker-1
+    volumes:
+      - ./app:/app/app
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  notification:
+    build: .
+    command: ["python", "-m", "app.notification"]
+    environment:
+      DATABASE_URL: postgresql://fanfest:${POSTGRES_PASSWORD:-local_dev_only_change_me}@postgres:5432/campus_fanfest
+      REDIS_URL: redis://redis:6379/0
+    volumes:
+      - ./app:/app/app
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
+  redis_data:

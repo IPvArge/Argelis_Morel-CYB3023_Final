@@ -1,0 +1,210 @@
+{
+  "prediction": "5 confirmed and 15 rejected",
+  "confirmed": 5,
+  "rejected": 15,
+  "before": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         0\n EVT-HEAT  |       30 |         0\n EVT-WWE   |       16 |         0\n(3 rows)\n\n",
+  "after": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         0\n EVT-HEAT  |        5 |         5\n EVT-WWE   |       16 |         0\n(3 rows)\n\n",
+  "requests": [
+    {
+      "request_id": "9755f10d-2b4d-4fc3-ba54-fcdd4e435f46",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1001",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.545235+00:00",
+      "processed_at": "2026-12-10T00:36:26.629575+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "8c5c811f-2379-48d0-a2e8-167166620772",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1002",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.546846+00:00",
+      "processed_at": "2026-12-10T00:36:26.617966+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "6e4c8159-a56c-4ffb-8c95-2207a450fc2e",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1003",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.530039+00:00",
+      "processed_at": "2026-12-10T00:36:26.574368+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "06ed3946-3d22-4f64-b2f7-8b24902d9ee7",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1004",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.536454+00:00",
+      "processed_at": "2026-12-10T00:36:26.577871+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "52666db4-6566-4124-a1f2-321661b19333",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1005",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.525655+00:00",
+      "processed_at": "2026-12-10T00:36:26.602990+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "6f524b3d-9f70-4c74-be4e-40df139f9b30",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1006",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.536320+00:00",
+      "processed_at": "2026-12-10T00:36:26.592196+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "5c399920-8cfa-4880-9854-28c4bb47f0c2",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1007",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.536168+00:00",
+      "processed_at": "2026-12-10T00:36:26.599297+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "97f241ba-6fcb-4f3f-a287-b575df9eadde",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1008",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.546409+00:00",
+      "processed_at": "2026-12-10T00:36:26.621519+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "60726f9f-e674-427e-a65b-7ee9653f9f55",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1009",
+      "status": "confirmed",
+      "result_message": "Reservation confirmed.",
+      "created_at": "2026-12-10T00:36:26.526377+00:00",
+      "processed_at": "2026-12-10T00:36:26.566420+00:00",
+      "reservation_id": "81629c10-2ec0-4db9-97dc-31f69dec252b"
+    },
+    {
+      "request_id": "9d1b5c11-3eee-43aa-ad35-3d8aaf8a9d0a",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1010",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.541176+00:00",
+      "processed_at": "2026-12-10T00:36:26.614429+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "fb86aa49-51fa-44d1-9cda-eb9842b0756b",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1011",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.550200+00:00",
+      "processed_at": "2026-12-10T00:36:26.633766+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "0c8e6a3d-8745-4651-be6c-f7651b39ae0a",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1012",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.535467+00:00",
+      "processed_at": "2026-12-10T00:36:26.581426+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "3393dd19-d585-4df7-a5b1-40070b480a40",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1013",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.547848+00:00",
+      "processed_at": "2026-12-10T00:36:26.625559+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "f9b60e16-669c-48ec-a098-d0437942f2ea",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1014",
+      "status": "confirmed",
+      "result_message": "Reservation confirmed.",
+      "created_at": "2026-12-10T00:36:26.521527+00:00",
+      "processed_at": "2026-12-10T00:36:26.538459+00:00",
+      "reservation_id": "708bf60a-fd1f-4a99-af1b-a6757298c8a4"
+    },
+    {
+      "request_id": "8d35d6b8-c629-41e1-a3cd-90fd903ad227",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1015",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.535396+00:00",
+      "processed_at": "2026-12-10T00:36:26.585022+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "c037de2f-e578-47d2-bff5-0c42db9447e1",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1016",
+      "status": "confirmed",
+      "result_message": "Reservation confirmed.",
+      "created_at": "2026-12-10T00:36:26.518364+00:00",
+      "processed_at": "2026-12-10T00:36:26.555275+00:00",
+      "reservation_id": "3064dc4f-94fe-47f5-89bd-5a52e8c40423"
+    },
+    {
+      "request_id": "918296f5-2933-4184-b7ed-068362eafc82",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1017",
+      "status": "confirmed",
+      "result_message": "Reservation confirmed.",
+      "created_at": "2026-12-10T00:36:26.526274+00:00",
+      "processed_at": "2026-12-10T00:36:26.561432+00:00",
+      "reservation_id": "fa72b690-372d-4514-a9f8-f7d728e58907"
+    },
+    {
+      "request_id": "6790c8e6-c461-4020-a749-2031ca226e3a",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1018",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.542647+00:00",
+      "processed_at": "2026-12-10T00:36:26.609616+00:00",
+      "reservation_id": null
+    },
+    {
+      "request_id": "7853a69c-e834-4bc1-89e7-c6052659a5ae",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1019",
+      "status": "confirmed",
+      "result_message": "Reservation confirmed.",
+      "created_at": "2026-12-10T00:36:26.529061+00:00",
+      "processed_at": "2026-12-10T00:36:26.570519+00:00",
+      "reservation_id": "62536e3c-0812-4ee1-90c5-28fabeee1f4d"
+    },
+    {
+      "request_id": "d3ee128e-2154-4de0-b9ce-bd7cb9b8e417",
+      "event_id": "EVT-HEAT",
+      "attendee_id": "ATT-1020",
+      "status": "rejected",
+      "result_message": "Event is full; no seat was reserved.",
+      "created_at": "2026-12-10T00:36:26.531488+00:00",
+      "processed_at": "2026-12-10T00:36:26.588603+00:00",
+      "reservation_id": null
+    }
+  ],
+  "result": "PASS"
+}

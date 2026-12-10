@@ -1,0 +1,28 @@
+{
+  "prediction": "Transaction rolls back, then succeeds on retry",
+  "before": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         0\n EVT-HEAT  |        5 |         5\n EVT-WWE   |       16 |         1\n(3 rows)\n\n",
+  "during_failure": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         0\n EVT-HEAT  |        5 |         5\n EVT-WWE   |       16 |         1\n(3 rows)\n\n",
+  "pending": {
+    "request_id": "c3fa4407-cbde-47c2-9756-7e979736721c",
+    "event_id": "EVT-49ERS",
+    "attendee_id": "ATT-1023",
+    "status": "pending",
+    "result_message": null,
+    "created_at": "2026-12-10T00:37:56.100522+00:00",
+    "processed_at": null,
+    "reservation_id": null
+  },
+  "recovered": {
+    "request_id": "c3fa4407-cbde-47c2-9756-7e979736721c",
+    "event_id": "EVT-49ERS",
+    "attendee_id": "ATT-1023",
+    "status": "confirmed",
+    "result_message": "Reservation confirmed.",
+    "created_at": "2026-12-10T00:37:56.100522+00:00",
+    "processed_at": "2026-12-10T00:38:05.328051+00:00",
+    "reservation_id": "3bc6b97f-7d6d-496f-93f1-396646df445f"
+  },
+  "after": " event_id  | capacity | confirmed \n-----------+----------+-----------\n EVT-49ERS |       49 |         1\n EVT-HEAT  |        5 |         5\n EVT-WWE   |       16 |         1\n(3 rows)\n\n",
+  "failure_logged": true,
+  "result": "PASS"
+}
