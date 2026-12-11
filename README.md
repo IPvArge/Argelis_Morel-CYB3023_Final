@@ -2,9 +2,9 @@
 
 CYB 3023 individual final examination project. This is an educational prototype using fictional events and attendees only. It does not represent actual scheduled games, official team/WWE events, or a real appearance by Ric Flair. It has no real ticketing, payment, or external messaging integration.
 
-## Milestone 1 status
+## Project status
 
-This repository contains the initial implementation for the first reservation path: browser client → FastAPI → Redis Stream → separate processor → PostgreSQL → client status lookup. It is **not a verified submission until the student runs it locally, records actual results, and reviews the implementation**.
+The original reservation path is: browser client → FastAPI → Redis Stream → separate processor → PostgreSQL → client status lookup. The final version adds cancellation and simulated venue-change notifications. See the experiment evidence for recorded outcomes.
 
 ## Technology and prerequisites
 
@@ -43,11 +43,11 @@ The `postgres` and `redis` services should show healthy. The API and processor s
 ## 3. Verify the services
 
 ```bash
-curl http://localhost:8000/health
-curl http://localhost:8000/api/events
+curl http://localhost:8001/health
+curl http://localhost:8001/api/events
 ```
 
-Open the client at http://localhost:8000. Open interactive API documentation at http://localhost:8000/docs.
+Open the client at http://localhost:8001. Open interactive API documentation at http://localhost:8001/docs.
 
 The health endpoint checks API-to-Redis and API-to-PostgreSQL connectivity. It does not prove that a reservation was processed.
 
@@ -58,7 +58,7 @@ Use the browser client, select a fictional attendee, and click **Request one sea
 You can also submit a request from Terminal (replace the idempotency key if you want a new logical request):
 
 ```bash
-curl -i -X POST http://localhost:8000/api/reservations \
+curl -i -X POST http://localhost:8001/api/reservations \
   -H 'Content-Type: application/json' \
   -H 'Idempotency-Key: m1-terminal-demo-001' \
   -d '{"event_id":"EVT-49ERS","attendee_id":"ATT-1001"}'
@@ -67,7 +67,7 @@ curl -i -X POST http://localhost:8000/api/reservations \
 Copy the returned `request_id`, then check it:
 
 ```bash
-curl http://localhost:8000/api/reservations/PASTE_REQUEST_ID_HERE
+curl http://localhost:8001/api/reservations/PASTE_REQUEST_ID_HERE
 ```
 
 Inspect service logs:
@@ -117,10 +117,10 @@ docker compose up -d --build
 
 | Service | Container | Host port | Responsibility |
 |---|---|---:|---|
-| Browser client + API | `campus-api` | 8000 | Serves static UI and REST endpoints |
-| Redis | `campus-redis` | 6379 | Redis Streams transport for request IDs |
-| PostgreSQL | `campus-postgres` | 5433 (host) → 5432 (container) | Authoritative event, attendee, request, and reservation records |
-| Reservation processor | `campus-processor` | none | Independent consumer process; commits reservation outcomes |
+| Browser client + API | `api` | 8001 | Serves static UI and REST endpoints |
+| Redis | `redis` | 6380 | Redis Streams transport for request IDs |
+| PostgreSQL | `postgres` | 5434 (host) → 5432 (container) | Authoritative event, attendee, request, and reservation records |
+| Reservation processor | `processor` | none | Independent consumer process; commits reservation outcomes |
 
 All services run on one development computer using a Docker bridge network. Separate containers provide process isolation, not host-level high availability. A laptop, power, or host-network failure can stop every component. The database volume is local persistence, not an off-host backup.
 
@@ -144,7 +144,7 @@ A repeated idempotency key with the same event and attendee refers to the same l
 - `scripts/` — runnable smoke test.
 - `evidence/` — actual command output and screenshots captured by the student.
 
-## Milestone 1 known limitations
+## Original Milestone 1 limitations and final design context
 
 1. The API inserts a pending request into PostgreSQL and then publishes its request ID to Redis. A process failure between those operations can leave a pending database request without a stream entry. A transactional outbox/reconciler is a planned hardening step.
 2. The worker acknowledges a Redis Stream entry only after its PostgreSQL transaction commits. This protects against acknowledging before the database result exists. However, this initial worker does not yet reclaim abandoned pending entries from a crashed consumer. Pending-entry recovery is part of the later reliability experiments.
@@ -157,5 +157,9 @@ Create a private Git repository owned by you and preserve its history across all
 
 Capture real output and screenshots in `evidence/`. Record actual commands, outcomes, request IDs, worker logs, and database state. Do not fabricate test evidence, Git history, failures, corrections, or AI interactions. Review and understand every submitted file. Update `docs/ai_use_log.md` when AI materially assists with code, design, testing, or writing. Credit any external code or technical sources you use.
 
-## Milestones 2–3 upgrade (unverified draft)
-For an existing database, run `docker compose exec -T postgres psql -v ON_ERROR_STOP=1 -U fanfest -d campus_fanfest < sql/upgrade.sql` before starting updated services. Then `docker compose up -d --build`. Cancellation and venue endpoints are in `/docs`. Notification delivery is simulated in PostgreSQL. Organizer venue endpoint is local demonstration only; no authentication. Reconciliation may publish duplicates; database controls prevent duplicate effects. Runtime tests and submission records remain pending.
+## Milestones 2–3 upgrade
+For an existing database, run `docker compose exec -T postgres psql -v ON_ERROR_STOP=1 -U fanfest -d campus_fanfest < sql/upgrade.sql` before starting updated services. Then `docker compose up -d --build`. Cancellation and venue endpoints are in `/docs`. Notification delivery is simulated in PostgreSQL. Organizer venue endpoint is local demonstration only; no authentication. Reconciliation may publish duplicates; database controls prevent duplicate effects. For recorded runtime outcomes, consult the milestone evidence.
+
+## Final service checks
+
+The final Compose project is `campus-fanfest-final`. All published ports bind to loopback. The fifth service is `notification` (no published port). Use `docker compose logs --tail=100 notification` to inspect its activity. The original Milestone 1 project uses different host ports; do not reset its volumes when working on the final project.
